@@ -1,0 +1,1633 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>مملكة شيرو — القوانين واللائحة التنفيذية</title>
+  <meta name="description" content="اللائحة التنفيذية الموحّدة لمملكة شيرو: المبادئ العامة، القواعد الأساسية، مستويات الإجراءات، جدول العقوبات، والاستئناف.">
+  <meta name="theme-color" content="#090b10" id="metaTheme">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Aref+Ruqaa:wght@400;700&family=Shippori+Mincho+B1:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-body: #090b10;
+      --bg-card: rgba(18, 21, 29, 0.90);
+      --bg-topbar: rgba(9, 11, 16, 0.88);
+      --bg-sidebar: rgba(14, 16, 22, 0.95);
+      --bg-footer: #070910;
+
+      --text-main: #f4f0e7;
+      --text-secondary: #b5b5bd;
+      --text-muted: #7a7a85;
+
+      --border: rgba(233, 222, 194, 0.13);
+      --border-soft: rgba(233, 222, 194, 0.06);
+
+      --gold: #d1b574;
+      --gold-hover: #eee0b9;
+      --gold-soft: rgba(209, 181, 116, 0.10);
+      --gold-strong: rgba(209, 181, 116, 0.25);
+
+      --table-header-bg: rgba(209, 181, 116, 0.08);
+      --table-even: rgba(255, 255, 255, 0.02);
+      --note-bg: rgba(209, 181, 116, 0.05);
+
+      --topbar-text: #f4f0e7;
+      --nav-text: #b5b5bd;
+      --nav-active-bg: rgba(209, 181, 116, 0.10);
+      --nav-active-text: #d1b574;
+
+      --whatsapp: #25d366;
+      --whatsapp-soft: rgba(37, 211, 102, 0.10);
+
+      --shadow: 0 4px 24px rgba(0, 0, 0, 0.45);
+      --overlay: rgba(0, 0, 0, 0.75);
+      --hero-glow: rgba(209, 181, 116, 0.10);
+    }
+
+    body.light {
+      --bg-body: #f1eee6;
+      --bg-card: #ffffff;
+      --bg-topbar: rgba(255, 255, 255, 0.95);
+      --bg-sidebar: #ffffff;
+      --bg-footer: #f1eee6;
+
+      --text-main: #16161c;
+      --text-secondary: #3f3f4a;
+      --text-muted: #7a7a85;
+
+      --border: rgba(0, 0, 0, 0.08);
+      --border-soft: rgba(0, 0, 0, 0.04);
+
+      --gold: #b8943f;
+      --gold-hover: #8a6e28;
+      --gold-soft: rgba(184, 148, 63, 0.10);
+      --gold-strong: rgba(184, 148, 63, 0.25);
+
+      --table-header-bg: rgba(184, 148, 63, 0.10);
+      --table-even: rgba(0, 0, 0, 0.02);
+      --note-bg: #faf7f0;
+
+      --topbar-text: #16161c;
+      --nav-text: #3f3f4a;
+      --nav-active-bg: rgba(184, 148, 63, 0.10);
+      --nav-active-text: #8a6e28;
+
+      --whatsapp: #128c7e;
+      --whatsapp-soft: rgba(18, 140, 126, 0.08);
+
+      --shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+      --overlay: rgba(241, 238, 230, 0.85);
+      --hero-glow: rgba(184, 148, 63, 0.08);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: "Tajawal", system-ui, -apple-system, sans-serif;
+      background: var(--bg-body);
+      color: var(--text-secondary);
+      line-height: 1.85;
+      font-size: 15.5px;
+      direction: rtl;
+      transition: background .3s, color .3s, font-size .2s;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    body.font-small  { font-size: 14px; }
+    body.font-normal { font-size: 15.5px; }
+    body.font-large  { font-size: 17.5px; }
+
+    a { color: var(--gold); }
+    a:hover { color: var(--gold-hover); }
+
+    a:focus-visible, button:focus-visible, input:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+      border-radius: 6px;
+    }
+    .hidden { display: none !important; }
+
+    .skip-link {
+      position: absolute; top: -60px; right: 16px;
+      background: var(--gold); color: #0a0a0f;
+      padding: 10px 18px; font-weight: 700;
+      border-radius: 0 0 6px 6px; z-index: 9999;
+      text-decoration: none; transition: top .2s;
+    }
+    .skip-link:focus { top: 0; }
+
+    .progress-bar {
+      position: fixed; top: 0; right: 0; height: 2px; width: 0%;
+      background: linear-gradient(90deg, var(--gold), var(--gold-hover));
+      z-index: 9999; transition: width .1s ease;
+      box-shadow: 0 0 12px var(--gold);
+    }
+
+    /* ============ Top Bar ============ */
+    .top-bar {
+      background: var(--bg-topbar);
+      color: var(--topbar-text);
+      padding: 10px 0 8px;
+      border-bottom: 1px solid var(--border);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      position: sticky; top: 0; z-index: 100;
+      transition: background .3s, color .3s, border-color .3s;
+    }
+    .top-bar .container {
+      max-width: 1240px; margin: 0 auto; padding: 0 20px;
+      display: flex; justify-content: space-between;
+      align-items: center; gap: 12px;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 10px;
+      text-decoration: none; color: var(--topbar-text);
+      font-weight: 700; font-size: 14px; flex-shrink: 0;
+    }
+    .brand .logo {
+      width: 36px; height: 36px;
+      background: rgba(209, 181, 116, 0.08);
+      color: var(--gold);
+      border: 1.5px solid var(--gold);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-family: "Shippori Mincho B1", serif;
+      font-size: 16px; font-weight: 700; flex-shrink: 0;
+      box-shadow: 0 0 16px rgba(209, 181, 116, 0.2);
+    }
+    .brand:hover { color: var(--gold); }
+    .brand-text { font-family: "Aref Ruqaa", serif; font-size: 1.05rem; }
+
+    .top-actions {
+      display: flex; gap: 6px; align-items: center;
+      flex-wrap: nowrap; margin-right: auto;
+    }
+
+    .icon-btn {
+      background: transparent; border: 1px solid var(--border);
+      color: var(--topbar-text); width: 38px; height: 38px;
+      border-radius: 8px; cursor: pointer; font-family: inherit;
+      font-size: 16px; display: inline-flex; align-items: center;
+      justify-content: center; transition: all .2s; flex-shrink: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .icon-btn:hover {
+      background: var(--gold-soft);
+      color: var(--gold);
+      border-color: var(--gold-strong);
+    }
+    .icon-btn[aria-pressed="true"] {
+      background: var(--gold-soft);
+      color: var(--gold);
+      border-color: var(--gold-strong);
+    }
+
+    .font-size-ctrl {
+      display: inline-flex; border: 1px solid var(--border);
+      border-radius: 8px; overflow: hidden; flex-shrink: 0;
+    }
+    .font-size-ctrl button {
+      background: transparent; border: none; color: var(--topbar-text);
+      width: 34px; height: 36px; cursor: pointer; font-family: inherit;
+      font-size: 12px; font-weight: 700; transition: background .2s, color .2s;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .font-size-ctrl button:hover:not(:disabled) {
+      background: var(--gold-soft); color: var(--gold);
+    }
+    .font-size-ctrl .val {
+      width: auto; padding: 0 10px; font-size: 11.5px;
+      cursor: default; border-right: 1px solid var(--border);
+      border-left: 1px solid var(--border);
+    }
+    .font-size-ctrl .val:hover {
+      background: transparent; color: var(--topbar-text);
+    }
+
+    .sidebar-toggle { display: none; }
+
+    /* ============ Layout ============ */
+    .layout {
+      max-width: 1240px; margin: 0 auto; padding: 30px 20px 50px;
+      display: grid; grid-template-columns: 260px 1fr; gap: 30px;
+      align-items: start; width: 100%; flex: 1;
+    }
+    main { min-width: 0; min-height: 60vh; }
+
+    /* ============ Sidebar ============ */
+    .sidebar {
+      position: sticky; top: 80px;
+      background: var(--bg-card);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px 12px;
+      max-height: calc(100vh - 100px); overflow-y: auto;
+      transition: background .3s, border-color .3s;
+      scrollbar-width: thin;
+      scrollbar-color: var(--gold-strong) transparent;
+    }
+    .sidebar::-webkit-scrollbar { width: 4px; }
+    .sidebar::-webkit-scrollbar-thumb {
+      background: var(--gold-strong); border-radius: 2px;
+    }
+    .sidebar h3 {
+      font-family: "Shippori Mincho B1", serif;
+      font-size: 11.5px; font-weight: 700;
+      color: var(--text-muted);
+      margin: 0 12px 10px; letter-spacing: 0.15em;
+    }
+    .sidebar ul { list-style: none; }
+    .sidebar li { margin-bottom: 3px; }
+    .sidebar a {
+      display: flex; align-items: center; gap: 10px;
+      padding: 10px 12px; color: var(--nav-text);
+      text-decoration: none; font-size: 14px; border-radius: 8px;
+      transition: background .2s, color .2s; font-weight: 500;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .sidebar a:hover { background: var(--gold-soft); color: var(--gold); }
+    .sidebar a.active {
+      background: var(--nav-active-bg);
+      color: var(--nav-active-text);
+      font-weight: 700;
+      box-shadow: inset 2px 0 0 var(--gold);
+    }
+    .sidebar a .ico {
+      display: inline-block; width: 20px;
+      text-align: center; font-size: 14px; flex-shrink: 0;
+    }
+    .sidebar a .bookmark-dot {
+      margin-right: auto; color: var(--gold); font-size: 11px;
+    }
+    .sidebar-close { display: none; }
+
+    /* ============ Home ============ */
+    .home-hero {
+      position: relative;
+      background: var(--bg-card);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 48px 36px 40px;
+      margin-bottom: 25px;
+      transition: background .3s, border-color .3s;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .home-hero::before {
+      content: "";
+      position: absolute;
+      top: -50%; left: 50%;
+      transform: translateX(-50%);
+      width: 700px; height: 700px;
+      background: radial-gradient(circle, var(--hero-glow) 0%, transparent 60%);
+      pointer-events: none;
+    }
+    .home-hero > * { position: relative; }
+
+    .hero-jp {
+      font-family: "Shippori Mincho B1", serif;
+      font-size: 0.82rem;
+      letter-spacing: 0.4em;
+      color: var(--gold);
+      opacity: 0.55;
+      margin-bottom: 14px;
+      text-align: center;
+    }
+    .home-hero h1 {
+      font-family: "Aref Ruqaa", serif;
+      font-size: clamp(1.9rem, 4.5vw, 2.8rem);
+      color: var(--text-main);
+      margin-bottom: 16px;
+      font-weight: 700;
+      line-height: 1.4;
+      text-align: center;
+      background: linear-gradient(180deg, #ffffff 0%, #e6c988 55%, #c9a961 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    body.light .home-hero h1 {
+      background: linear-gradient(180deg, #16161c 0%, #8a6e28 55%, #b8943f 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-divider {
+      display: flex; align-items: center;
+      justify-content: center; gap: 14px;
+      margin: 0 auto 22px;
+      max-width: 260px;
+      color: var(--gold);
+    }
+    .hero-divider::before,
+    .hero-divider::after {
+      content: ""; flex: 1; height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      opacity: 0.4;
+    }
+    .hero-divider span {
+      font-size: 0.7rem; letter-spacing: 0.4em; opacity: 0.7;
+    }
+    .home-hero p {
+      color: var(--text-secondary);
+      max-width: 760px;
+      margin: 0 auto 24px;
+      text-align: center;
+      font-size: 1rem;
+      line-height: 1.9;
+    }
+    .home-hero .meta-line {
+      display: flex; gap: 18px; flex-wrap: wrap;
+      justify-content: center;
+      font-size: 13px; color: var(--text-muted);
+      padding-top: 20px;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .home-title {
+      font-family: "Tajawal", sans-serif;
+      font-size: 17px; font-weight: 700;
+      color: var(--text-main);
+      margin: 32px 0 18px;
+      padding-right: 14px;
+      border-right: 3px solid var(--gold);
+      line-height: 1.4;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--bg-card);
+      -webkit-backdrop-filter: blur(10px);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      text-decoration: none;
+      color: var(--text-main);
+      transition: transform .25s, border-color .25s, box-shadow .25s;
+      display: flex; flex-direction: column; gap: 8px;
+      position: relative; overflow: hidden;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .card::before {
+      content: ''; position: absolute;
+      top: 0; right: 0; width: 2px; height: 100%;
+      background: var(--gold);
+      transform: scaleY(0); transform-origin: top;
+      transition: transform .3s;
+    }
+    .card:hover {
+      border-color: var(--gold-strong);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    }
+    .card:hover::before { transform: scaleY(1); }
+    .card .ico {
+      font-size: 26px; line-height: 1;
+      margin-bottom: 6px; color: var(--gold);
+    }
+    .card h3 {
+      font-family: "Tajawal", sans-serif;
+      font-size: 16px; font-weight: 700;
+      color: var(--text-main); margin: 0;
+    }
+    .card p {
+      font-size: 13px; color: var(--text-muted);
+      margin: 0; line-height: 1.65;
+    }
+    .card .arrow {
+      margin-top: auto; padding-top: 6px;
+      color: var(--gold); font-weight: 700; font-size: 12.5px;
+    }
+
+    /* ============ Breadcrumb ============ */
+    .breadcrumb {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 13px; color: var(--text-muted);
+      margin-bottom: 16px; flex-wrap: wrap;
+    }
+    .breadcrumb a {
+      color: var(--text-muted); text-decoration: none;
+      transition: color .2s;
+    }
+    .breadcrumb a:hover { color: var(--gold); }
+    .breadcrumb .sep { opacity: .4; }
+    .breadcrumb .current {
+      color: var(--text-main); font-weight: 600;
+      font-family: "Tajawal", sans-serif;
+    }
+    .breadcrumb-actions { margin-right: auto; display: flex; gap: 6px; }
+    .breadcrumb-actions button {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      padding: 5px 10px;
+      border-radius: 6px; cursor: pointer;
+      font-family: inherit; font-size: 13px;
+      display: inline-flex; align-items: center;
+      gap: 4px; transition: all .2s;
+      min-width: 34px; justify-content: center;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .breadcrumb-actions button:hover {
+      color: var(--gold); border-color: var(--gold-strong);
+    }
+    .breadcrumb-actions button[aria-pressed="true"] {
+      background: var(--gold); color: #0a0a0f; border-color: var(--gold);
+    }
+
+    /* ============ Section view ============ */
+    .section-header {
+      position: relative;
+      background: var(--bg-card);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 30px 32px;
+      margin-bottom: 20px;
+      transition: background .3s, border-color .3s;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .section-header::after {
+      content: "";
+      position: absolute;
+      top: 0; right: 0;
+      width: 180px; height: 180px;
+      background: radial-gradient(circle at top right, var(--gold-soft), transparent 70%);
+      pointer-events: none;
+    }
+    .section-header .meta {
+      font-family: "Shippori Mincho B1", serif;
+      font-size: 11px; color: var(--gold);
+      font-weight: 700; margin-bottom: 8px;
+      letter-spacing: 0.2em;
+      opacity: 0.85;
+    }
+    .section-header h1 {
+      font-family: "Aref Ruqaa", serif;
+      font-size: clamp(1.6rem, 3.5vw, 2rem);
+      color: var(--text-main);
+      font-weight: 700;
+      line-height: 1.4;
+      margin: 0 0 8px;
+    }
+    .section-header .section-desc {
+      font-size: 14px; color: var(--text-muted);
+      margin: 0; line-height: 1.7;
+    }
+
+    .section-content {
+      background: var(--bg-card);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 30px 32px;
+      margin-bottom: 20px;
+      transition: background .3s, border-color .3s;
+    }
+    .section-content h2 {
+      font-family: "Tajawal", sans-serif;
+      font-size: 19px; font-weight: 700;
+      color: var(--text-main);
+      border-right: 3px solid var(--gold);
+      padding-right: 14px;
+      margin-bottom: 20px; line-height: 1.5;
+    }
+    .section-content h3 {
+      font-family: "Tajawal", sans-serif;
+      font-size: 16.5px; font-weight: 700;
+      color: var(--gold-hover);
+      margin: 26px 0 12px;
+      padding-right: 10px;
+      border-right: 2px solid var(--border);
+    }
+    .section-content p,
+    .section-content li {
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+    .section-content ul,
+    .section-content ol {
+      padding-right: 22px; margin-bottom: 12px;
+    }
+    .section-content li { margin-bottom: 10px; }
+    .section-content strong {
+      color: var(--text-main); font-weight: 700;
+    }
+
+    /* Table */
+    .table-wrap {
+      width: 100%; overflow-x: auto;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      margin: 18px 0;
+      -webkit-overflow-scrolling: touch;
+    }
+    table {
+      width: 100%; border-collapse: collapse;
+      font-size: 14.5px; min-width: 500px;
+    }
+    caption {
+      caption-side: top; text-align: right;
+      padding: 10px 4px; font-size: 13px;
+      color: var(--text-muted);
+    }
+    th, td {
+      border: 1px solid var(--border-soft);
+      padding: 13px 14px;
+      text-align: right; vertical-align: top;
+    }
+    th {
+      background: var(--table-header-bg);
+      color: var(--gold);
+      font-weight: 700; white-space: nowrap;
+      font-family: "Tajawal", sans-serif;
+      font-size: 14px;
+    }
+    tbody tr:nth-child(even) { background: var(--table-even); }
+    tbody tr:hover { background: var(--gold-soft); }
+    td { color: var(--text-secondary); }
+
+    /* Note */
+    .note {
+      background: var(--note-bg);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      border-right: 3px solid var(--gold);
+      padding: 18px 22px;
+      border-radius: 10px;
+      margin: 20px 0; font-size: 14.5px;
+      line-height: 1.8;
+    }
+    .note strong { color: var(--gold); }
+
+    /* ===== أزرار التواصل / واتساب ===== */
+    .contact-links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin: 22px 0;
+    }
+    .contact-link {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 20px;
+      background: linear-gradient(135deg, var(--whatsapp-soft), transparent);
+      border: 1px solid rgba(37, 211, 102, 0.35);
+      border-radius: 12px;
+      text-decoration: none;
+      color: var(--text-main);
+      transition: all .25s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .contact-link:hover {
+      border-color: var(--whatsapp);
+      box-shadow: 0 4px 24px rgba(37, 211, 102, 0.22);
+      transform: translateY(-2px);
+      color: var(--text-main);
+    }
+    .contact-icon {
+      font-size: 1.8rem;
+      flex-shrink: 0;
+      line-height: 1;
+    }
+    .contact-text {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      min-width: 0;
+    }
+    .contact-text strong {
+      color: var(--text-main);
+      font-size: 15px;
+      font-weight: 700;
+      display: block;
+    }
+    .contact-text small {
+      color: var(--text-muted);
+      font-size: 12.5px;
+      display: block;
+    }
+    .contact-arrow {
+      color: var(--whatsapp);
+      font-weight: 700;
+      font-size: 1.15rem;
+      flex-shrink: 0;
+    }
+
+    /* Prev/Next */
+    .prev-next {
+      display: flex; justify-content: space-between;
+      gap: 14px; margin-top: 24px; flex-wrap: wrap;
+    }
+    .prev-next a {
+      flex: 1; min-width: 0;
+      background: var(--bg-card);
+      -webkit-backdrop-filter: blur(10px);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+      text-decoration: none;
+      color: var(--text-main);
+      transition: all .2s;
+      display: flex; flex-direction: column; gap: 4px;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .prev-next a:hover {
+      border-color: var(--gold-strong);
+      transform: translateY(-2px);
+    }
+    .prev-next a .label {
+      font-family: "Shippori Mincho B1", serif;
+      font-size: 10.5px; color: var(--text-muted);
+      letter-spacing: 0.1em; font-weight: 600;
+    }
+    .prev-next a .title {
+      font-family: "Tajawal", sans-serif;
+      font-size: 14.5px; font-weight: 700;
+      color: var(--text-main);
+      overflow: hidden; text-overflow: ellipsis;
+    }
+    .prev-next a.next { text-align: left; }
+
+    /* ============ Search ============ */
+    .search-overlay {
+      position: fixed; inset: 0; background: var(--overlay);
+      -webkit-backdrop-filter: blur(6px);
+      backdrop-filter: blur(6px);
+      z-index: 500; display: none;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 60px 20px 20px;
+    }
+    .search-overlay.open { display: flex; }
+    .search-box {
+      background: var(--bg-card);
+      -webkit-backdrop-filter: blur(20px);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      width: 100%; max-width: 640px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+      overflow: hidden;
+      animation: slideDown .2s ease;
+    }
+    @keyframes slideDown {
+      from { opacity: 0; transform: translateY(-15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .search-input-wrap {
+      display: flex; align-items: center;
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      gap: 12px;
+    }
+    .search-input-wrap input {
+      flex: 1; background: transparent;
+      border: none; color: var(--text-main);
+      font-family: "Tajawal", sans-serif;
+      font-size: 16px; outline: none; min-width: 0;
+    }
+    .search-input-wrap input::placeholder { color: var(--text-muted); }
+    .search-input-wrap .ico { color: var(--gold); font-size: 18px; }
+    .search-input-wrap kbd {
+      background: var(--bg-body);
+      border: 1px solid var(--border);
+      border-radius: 4px; padding: 2px 8px;
+      font-size: 11px; color: var(--text-muted);
+      font-family: monospace; flex-shrink: 0;
+    }
+    .search-results { max-height: 60vh; overflow-y: auto; }
+    .search-result {
+      display: block; padding: 12px 20px;
+      border-bottom: 1px solid var(--border-soft);
+      text-decoration: none; color: var(--text-main);
+      transition: background .15s;
+    }
+    .search-result:hover,
+    .search-result:focus {
+      background: var(--gold-soft); outline: none;
+    }
+    .search-result .sr-section {
+      font-family: "Shippori Mincho B1", serif;
+      font-size: 10.5px; color: var(--gold);
+      font-weight: 700; margin-bottom: 3px;
+      letter-spacing: 0.1em;
+    }
+    .search-result .sr-text {
+      font-size: 13.5px; color: var(--text-secondary);
+      line-height: 1.6;
+    }
+    .search-result mark {
+      background: var(--gold); color: #0a0a0f;
+      padding: 0 2px; border-radius: 2px;
+    }
+    .search-empty {
+      padding: 40px 20px; text-align: center;
+      color: var(--text-muted); font-size: 14px;
+    }
+    .search-hint {
+      padding: 10px 20px;
+      font-size: 11.5px; color: var(--text-muted);
+      background: var(--bg-body);
+      border-top: 1px solid var(--border);
+      display: flex; gap: 16px; flex-wrap: wrap;
+    }
+    .search-hint kbd {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 3px; padding: 1px 6px;
+      font-size: 10px; font-family: monospace;
+    }
+
+    /* ============ Footer ============ */
+    footer {
+      background: var(--bg-footer);
+      color: var(--text-muted);
+      padding: 28px 20px;
+      text-align: center; font-size: 13px;
+      border-top: 1px solid var(--border);
+      transition: background .3s, border-color .3s;
+    }
+    footer a { color: var(--gold); text-decoration: none; }
+    footer a:hover { color: var(--gold-hover); }
+    footer .footer-links {
+      display: flex; justify-content: center;
+      gap: 20px; flex-wrap: wrap; margin-bottom: 14px;
+    }
+    footer .copyright { font-size: 12px; }
+    footer .footer-jp {
+      font-family: "Shippori Mincho B1", serif;
+      color: var(--gold);
+      opacity: 0.5; margin-top: 6px;
+      font-size: 11px; letter-spacing: 0.15em;
+    }
+
+    /* ============ To Top ============ */
+    .to-top {
+      position: fixed; bottom: 24px; left: 24px;
+      width: 46px; height: 46px; border-radius: 50%;
+      background: var(--gold); color: #0a0a0f;
+      border: none; font-size: 20px; font-weight: 700;
+      cursor: pointer; display: flex;
+      align-items: center; justify-content: center;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.4);
+      opacity: 0; visibility: hidden;
+      transform: translateY(12px);
+      transition: opacity .25s, transform .25s, visibility .25s, background .2s;
+      z-index: 90;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .to-top.show {
+      opacity: 1; visibility: visible; transform: translateY(0);
+    }
+    .to-top:hover { background: var(--gold-hover); }
+
+    /* ============ Toast ============ */
+    .toast {
+      position: fixed; bottom: 24px; left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: var(--gold); color: #0a0a0f;
+      padding: 10px 22px;
+      border-radius: 8px; font-weight: 700;
+      font-size: 14px; z-index: 999;
+      transition: transform .3s ease;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3);
+      pointer-events: none;
+      max-width: calc(100vw - 40px);
+      text-align: center;
+    }
+    .toast.show { transform: translateX(-50%) translateY(0); }
+
+    /* Backdrop */
+    .backdrop {
+      position: fixed; inset: 0; background: var(--overlay);
+      z-index: 350; display: none;
+    }
+    .backdrop.open { display: block; }
+
+    /* ============ Responsive ============ */
+    @media (max-width: 900px) {
+      .layout {
+        grid-template-columns: 1fr;
+        padding: 18px 14px 40px; gap: 14px;
+      }
+      .sidebar-toggle { display: inline-flex; }
+      .sidebar {
+        position: fixed; top: 0; right: 0; bottom: 0;
+        width: 290px; max-height: 100vh;
+        border-radius: 0; z-index: 400;
+        transform: translateX(100%);
+        transition: transform .3s ease;
+        border-left: 1px solid var(--border);
+        border-right: none;
+        padding: 70px 14px 30px;
+        overflow-y: auto;
+      }
+      .sidebar.open {
+        transform: translateX(0);
+        box-shadow: -10px 0 30px rgba(0, 0, 0, 0.4);
+      }
+      .sidebar-close {
+        display: flex; align-items: center; justify-content: center;
+        position: absolute; top: 15px; left: 15px;
+        background: transparent; border: 1px solid var(--border);
+        color: var(--text-main); width: 40px; height: 40px;
+        border-radius: 8px; font-size: 18px; cursor: pointer;
+      }
+      .sidebar a { padding: 12px 14px; font-size: 15px; }
+
+      .home-hero { padding: 32px 22px 26px; }
+      .home-hero h1 { font-size: 1.5rem; }
+      .home-title { font-size: 15.5px; }
+
+      .section-header { padding: 22px 22px; }
+      .section-header h1 { font-size: 1.35rem; }
+      .section-content { padding: 22px 20px; }
+      .section-content h2 { font-size: 17px; }
+      .section-content h3 { font-size: 15px; }
+
+      .cards { grid-template-columns: 1fr 1fr; gap: 12px; }
+      .card { padding: 16px; }
+      .card .ico { font-size: 22px; }
+      .card h3 { font-size: 14px; }
+      .card p { font-size: 12px; }
+
+      .top-bar .container { padding: 0 14px; gap: 10px; }
+      .brand-text { display: none; }
+      .to-top { bottom: 18px; left: 18px; width: 42px; height: 42px; }
+      .prev-next a { padding: 14px 16px; }
+      .prev-next a .title { font-size: 13px; }
+
+      .search-overlay { padding: 20px 14px; }
+    }
+
+    @media (max-width: 600px) {
+      .font-size-ctrl { display: none; }
+      .icon-btn { width: 40px; height: 40px; }
+      .breadcrumb-actions button { padding: 6px 10px; font-size: 14px; }
+      .section-content h2 { font-size: 16px; }
+      .table-wrap { margin: 14px 0; border-radius: 8px; }
+      th, td { padding: 10px 12px; font-size: 13.5px; }
+      .prev-next { gap: 10px; }
+      .prev-next a { padding: 12px; }
+      .prev-next a .label { font-size: 10px; }
+      .prev-next a .title { font-size: 12.5px; }
+
+      .contact-link { padding: 14px 16px; gap: 12px; }
+      .contact-icon { font-size: 1.5rem; }
+      .contact-text strong { font-size: 14px; }
+      .contact-text small { font-size: 11.5px; }
+    }
+
+    @media (max-width: 500px) {
+      .cards { grid-template-columns: 1fr; }
+      .home-hero h1 { font-size: 1.3rem; }
+      .home-hero p { font-size: 14px; }
+      .brand .logo { width: 32px; height: 32px; font-size: 14px; }
+      .section-header h1 { font-size: 1.2rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: .001ms !important;
+        transition-duration: .001ms !important;
+      }
+    }
+
+    @media print {
+      .top-bar, .sidebar, .to-top, .skip-link, .search-overlay,
+      .breadcrumb-actions, .prev-next, footer .footer-links,
+      .progress-bar, .backdrop, .toast, .sidebar-toggle,
+      .hero-jp, .hero-divider { display: none !important; }
+      body { background: #fff !important; color: #000 !important; font-size: 12pt; }
+      .layout { display: block; padding: 0; max-width: none; }
+      .section-content, .section-header, .home-hero {
+        border: 1px solid #bbb !important;
+        box-shadow: none !important;
+        background: #fff !important;
+        margin-bottom: 12px;
+      }
+      .home-hero h1 {
+        background: none !important;
+        -webkit-text-fill-color: #000 !important;
+        color: #000 !important;
+      }
+      a { color: #000 !important; text-decoration: none !important; }
+      th { background: #eee !important; color: #000 !important; }
+      .breadcrumb { display: flex !important; }
+      .section-header { break-inside: avoid; }
+      .contact-link { border: 1px solid #bbb !important; background: #fafafa !important; }
+    }
+  </style>
+</head>
+<body class="font-normal" id="top">
+
+  <a href="#main" class="skip-link">تخطي إلى المحتوى</a>
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- ============ Top Bar ============ -->
+  <header class="top-bar">
+    <div class="container">
+      <a href="#home" class="brand" data-nav="home">
+        <div class="logo" aria-hidden="true">白</div>
+        <span class="brand-text">مملكة شيرو</span>
+      </a>
+      <div class="top-actions">
+        <button class="icon-btn sidebar-toggle" id="sidebarToggle" aria-label="القائمة" aria-expanded="false" type="button">☰</button>
+        <button class="icon-btn" id="searchBtn" aria-label="بحث" title="بحث (/)" type="button">🔍</button>
+        <div class="font-size-ctrl" role="group" aria-label="حجم الخط">
+          <button type="button" data-size="small" aria-label="تصغير الخط">A−</button>
+          <button type="button" class="val" disabled id="fontSizeLabel">عادي</button>
+          <button type="button" data-size="large" aria-label="تكبير الخط">A+</button>
+        </div>
+        <button class="icon-btn" id="themeBtn" aria-pressed="false" aria-label="تبديل الوضع" type="button">☀️</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ Search Overlay ============ -->
+  <div class="search-overlay" id="searchOverlay" role="dialog" aria-label="بحث في القوانين">
+    <div class="search-box">
+      <div class="search-input-wrap">
+        <span class="ico" aria-hidden="true">🔍</span>
+        <input type="text" id="searchInput" placeholder="ابحث في كل الأقسام..." autocomplete="off" aria-label="بحث">
+        <kbd>ESC</kbd>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+      <div class="search-hint">
+        <span><kbd>/</kbd> بحث</span>
+        <span><kbd>j</kbd> التالي</span>
+        <span><kbd>k</kbd> السابق</span>
+        <span><kbd>h</kbd> الرئيسية</span>
+        <span><kbd>Esc</kbd> إغلاق</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- ============ Layout ============ -->
+  <div class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="قائمة الأقسام">
+      <button class="sidebar-close" id="sidebarClose" aria-label="إغلاق القائمة" type="button">✕</button>
+      <h3>الأقسام</h3>
+      <ul id="sidebarNav"></ul>
+    </aside>
+
+    <main id="main">
+      <div id="viewHome">
+        <div class="home-hero">
+          <div class="hero-jp">王国シロ · 法典</div>
+          <h1>مملكة شيرو</h1>
+          <div class="hero-divider"><span>القوانين</span></div>
+          <p>
+            نسخة موحّدة قابلة للنشر. الهدف: توفير مساحة آمنة ومحترمة، وتطبيق قواعد واضحة على الجميع بعدل واتساق.
+            المسؤولية فردية، والإدارة تطبّق القواعد بحسب الضرر والتكرار لا بحسب الانطباعات الشخصية.
+          </p>
+          <div class="meta-line">
+            <span>📄 نسخة موحّدة</span>
+            <span>⚖️ تُطبَّق على الجميع</span>
+            <span>🛡️ مسؤولية فردية</span>
+            <span>🔍 ابحث بـ <kbd style="background:var(--bg-body);padding:1px 6px;border-radius:3px;border:1px solid var(--border);font-size:11px">/</kbd></span>
+          </div>
+        </div>
+        <h2 class="home-title">استعرض الأقسام</h2>
+        <div class="cards" id="cardsGrid"></div>
+      </div>
+
+      <div id="viewSection" class="hidden">
+        <nav class="breadcrumb" id="breadcrumb" aria-label="مسار التنقل"></nav>
+        <div class="section-header" id="sectionHeader"></div>
+        <div class="section-content" id="sectionContentWrap"></div>
+        <nav class="prev-next" id="prevNext" aria-label="التنقل بين الأقسام"></nav>
+      </div>
+    </main>
+  </div>
+
+  <!-- ============ Footer ============ -->
+  <footer>
+    <div class="footer-links">
+      <a href="#home" data-nav="home">الرئيسية</a>
+      <a href="#principles" data-nav="principles">المبادئ</a>
+      <a href="#penalties" data-nav="penalties">العقوبات</a>
+      <a href="#appeals" data-nav="appeals">الاستئناف</a>
+      <a href="#contact" data-nav="contact">تواصل</a>
+    </div>
+    <div class="copyright">© مملكة شيرو — Kingdom of Shiro | نسخة القوانين الموحّدة</div>
+    <div class="footer-jp">王国シロ</div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="العودة للأعلى" type="button">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- ============================================= -->
+  <!-- ============ TEMPLATES ====================== -->
+  <!-- ============================================= -->
+
+  <template id="tpl-principles">
+    <ol>
+      <li>كل عضو مسؤول عن حسابه ورسائله وتصرفاته. وجود العضو في المجموعة لا يعني أن الإدارة تقرّ أو تتبنّى مخالفاته الشخصية.</li>
+      <li>تُطبّق القواعد على الجميع دون تمييز. يُحدَّد الإجراء بحسب نوع المخالفة وضررها وتكرارها.</li>
+      <li>تُفسّر الإدارة هذه القواعد بما يحقق غرضها، مع توضيح سبب الإجراء للعضو متى أمكن، وحفظ خصوصية الأطراف.</li>
+      <li>لا تمنع هذه اللائحة أي شخص من طلب المساعدة أو الإبلاغ عن خطر أو مخالفة عبر القنوات المناسبة.</li>
+    </ol>
+    <div class="note">
+      <strong>تنويه هام:</strong> الإدارة بريئة من أي ذنب أو مخالفة يرتكبها أي عضو بصفة شخصية. المسؤولية فردية، والنتيجة تتبع الفعل.
+    </div>
+  </template>
+
+  <template id="tpl-rules">
+    <ol>
+      <li><strong>الاحترام والحدود:</strong> يُمنع السبّ والإهانة والتنمر والسخرية المتعمدة. يجب احترام طلب أي عضو بإنهاء التواصل أو عدم مراسلته.</li>
+      <li><strong>الخصوصية:</strong> يُمنع نشر بيانات أو صور أو تسجيلات أو محادثات خاصة تخص عضوًا من دون موافقته، باستثناء تقديم ما يلزم للإدارة سرًا للتحقق من بلاغ.</li>
+      <li><strong>المحتوى الآمن:</strong> يُمنع التهديد والابتزاز والتحرش والتشهير، وكذلك المحتوى الجنسي الصريح أو أي محتوى يخالف قوانين المنصة أو القانون المعمول به.</li>
+      <li><strong>الهوية:</strong> يُمنع انتحال شخصية عضو أو مشرف أو جهة إدارية، أو استخدام هوية مضللة بقصد الإضرار أو الخداع.</li>
+      <li><strong>الرسائل والإعلانات:</strong> يُمنع الإغراق بالرسائل أو التكرار المزعج أو نشر الإعلانات والروابط الترويجية من دون إذن الإدارة.</li>
+      <li><strong>سلامة المجموعة:</strong> يُمنع تعطيل المجموعة أو العبث بإعداداتها أو روابطها، كما يُمنع تقديم بلاغ كاذب عن علم أو التحريض على استهداف عضو.</li>
+      <li><strong>الخلافات:</strong> تُناقش الخلافات بهدوء، وتُرفع الشكاوى إلى الإدارة بدل تحويلها إلى هجوم جماعي أو تصفية حسابات علنية.</li>
+      <li><strong>تعليمات الإشراف:</strong> تُحترم التعليمات المتعلقة بسلامة المجموعة. ويجوز الاعتراض عليها باحترام عبر قناة الاعتراض الرسمية فقط.</li>
+      <li><strong>التواصل الخاص:</strong> لا تُرسل رسائل متكررة أو ذات طابع شخصي/جنسي بعد طلب التوقف. الإلحاح المستمر مخالفة حتى إن لم يتضمن ألفاظًا صريحة.</li>
+      <li><strong>التعاون في المراجعة:</strong> يُطلب من أطراف البلاغ تقديم المعلومات ذات الصلة للإدارة سرًا، وعدم نشر تفاصيل البلاغ أو بيانات الأطراف في المجموعة.</li>
+    </ol>
+  </template>
+
+  <template id="tpl-extra">
+    <p>هذه القواعد تُضاف إلى القواعد الأساسية ولا تستبدلها.</p>
+    <h3>مجموعة الشباب</h3>
+    <ul>
+      <li>تبقى المزاحمة والمنافسة ضمن حدود الاحترام؛ لا يُقبل استخدام «المزاح» لتبرير الإهانة أو التنمر.</li>
+      <li>يمنع تحويل النقاشات إلى تحديات أو استفزازات متكررة تستهدف عضوًا بعينه.</li>
+      <li>تُرفع الخلافات الشخصية إلى الإدارة بدل تعبئة الأعضاء ضد طرف آخر.</li>
+    </ul>
+    <h3>مجموعة البنات</h3>
+    <ul>
+      <li>تُحترم الحدود الشخصية، ويُمنع الضغط على أي عضوة لمشاركة صور أو معلومات أو تفاصيل خاصة.</li>
+      <li>يمنع تداول الأسرار أو الصور أو المحادثات الخاصة، حتى على سبيل المزاح أو الفضول.</li>
+      <li>لا تُستخدم المجموعة للتحريض الجماعي أو نشر الشائعات أو إحراج عضوة أمام الأخريات.</li>
+    </ul>
+    <h3>المجموعة المختلطة</h3>
+    <ul>
+      <li>يُمنع التحرش أو التعليق الجنسي غير المرغوب فيه أو الإلحاح في الرسائل الخاصة.</li>
+      <li>لا يُفترض الترحيب بالتواصل الخاص أو مشاركة الصور والمعلومات؛ يجب احترام الموافقة الصريحة وحدود كل عضو.</li>
+      <li>يمنع استخدام المجموعة للضغط العاطفي أو طلب الصور أو البيانات الشخصية.</li>
+    </ul>
+  </template>
+
+  <template id="tpl-actions">
+    <p>تُطبّق الإجراءات بصورة تصاعدية عند المخالفات العادية، مع إمكان تجاوز مرحلة عند وجود خطر أو ضرر جسيم موثّق.</p>
+    <ol>
+      <li><strong>تنبيه:</strong> للمخالفة البسيطة أو غير المقصودة.</li>
+      <li><strong>إنذار أول:</strong> عند تكرار المخالفة أو عندما تستدعي طبيعتها إجراءً رسميًا.</li>
+      <li><strong>إنذار أخير:</strong> عند تكرار مخالفة من الفئة نفسها خلال مدة سريان الإنذارات، أو عند مخالفة أشد.</li>
+      <li><strong>إيقاف مؤقت:</strong> من 3 إلى 14 يومًا، بحسب الضرر والتكرار.</li>
+      <li><strong>إزالة نهائية:</strong> للمخالفة الجسيمة، أو لتكرار المخالفة بعد الإيقاف المؤقت، بعد مراجعة إدارية موثّقة.</li>
+    </ol>
+    <div class="note">
+      <strong>ملاحظة:</strong> لا يلزم المرور بكل المراحل إذا كان السلوك ينطوي على خطر فوري أو مخالفة جسيمة.
+    </div>
+  </template>
+
+  <template id="tpl-penalties">
+    <div class="table-wrap">
+      <table>
+        <caption>الإجراء المعتاد لكل نوع مخالفة — إرشادي وليس آليًا</caption>
+        <thead>
+          <tr>
+            <th scope="col">نوع المخالفة</th>
+            <th scope="col">الإجراء المعتاد</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>إساءة لفظية بسيطة أو مخالفة تنظيمية أولى</td><td>تنبيه أو إنذار أول</td></tr>
+          <tr><td>سبّ أو تنمر متكرر، أو مضايقة غير جسيمة</td><td>إنذار أول أو إنذار أخير</td></tr>
+          <tr><td>سبام أو إعلان غير مصرّح به</td><td>تنبيه، ثم إنذار عند التكرار</td></tr>
+          <tr><td>انتحال هوية أو تضليل متعمد</td><td>إنذار أخير، وقد يصل إلى إيقاف مؤقت</td></tr>
+          <tr><td>نشر محادثة أو صورة أو بيانات خاصة دون إذن</td><td>إيقاف مؤقت + إزالة المحتوى (وقد تصل للإزالة النهائية)</td></tr>
+          <tr><td>تخريب المجموعة أو بلاغ كاذب متعمد</td><td>إيقاف مؤقت (وقد تصل للإزالة النهائية)</td></tr>
+          <tr><td>تهديد موثوق أو ابتزاز أو تحرش جسيم أو تشهير متعمد</td><td>تقييد فوري ثم مراجعة، وقد تصل للإزالة النهائية</td></tr>
+          <tr><td>تكرار المخالفة بعد إنذار أخير</td><td>إيقاف مؤقت</td></tr>
+          <tr><td>تكرار مخالفة جسيمة بعد الإيقاف المؤقت</td><td>مراجعة الإزالة النهائية</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>الجدول يحدد الإجراء المعتاد وليس وعدًا بعقوبة آلية. تُراعى جسامة الضرر والتكرار والقصد ومدى تعاون الأطراف.</p>
+  </template>
+
+  <template id="tpl-definitions">
+    <ul>
+      <li><strong>السبام:</strong> تكرار رسائل أو روابط أو منشنات أو إعلانات على نحو يزعج المجموعة. تكرار أكثر من 3 مرات خلال 24 ساعة مؤشر إرشادي.</li>
+      <li><strong>التحرش/المضايقة:</strong> سلوك غير مرغوب فيه مثل الإلحاح بعد طلب التوقف، أو التعليقات الجنسية غير المرغوبة، أو الملاحقة المتكررة.</li>
+      <li><strong>التشهير:</strong> نشر ادعاء ضار عن شخص بقصد الإضرار بسمعته أو مع العلم بأنه كاذب أو مضلل.</li>
+      <li><strong>مدة الإنذار:</strong> يسري 30 يومًا من تاريخ إصداره، ثم ينقضي لأغراض التصعيد إذا لم تقع مخالفة جديدة.</li>
+      <li><strong>عدم ازدواج العقوبة:</strong> لا تُفرض عقوبتان على السلوك نفسه.</li>
+      <li><strong>صلاحيات المشرف:</strong> يجوز له إزالة محتوى مخالف وإصدار تنبيه أو إنذار ورفع تقرير. لا يقرر المشرف منفردًا الإزالة النهائية.</li>
+      <li><strong>الخصوصية:</strong> يُنظر في طلب حذف بيانات العضو خلال 72 ساعة، ما لم يكن الاحتفاظ بها لازمًا لمراجعة بلاغ موثّق.</li>
+    </ul>
+  </template>
+
+  <template id="tpl-appeals">
+    <ol>
+      <li>يحق للعضو تقديم اعتراض واحد خلال 48 ساعة من إبلاغه بالقرار، عبر القناة الرسمية فقط.</li>
+      <li>يوضح الاعتراض القرار محل المراجعة وأسبابه، ويمكن إرفاق معلومات أو أدلة جديدة.</li>
+      <li>يراجع الاعتراض مسؤول إداري لم يتخذ القرار الأصلي متى أمكن، ويصدر الرد خلال مدة معقولة.</li>
+      <li>لا يوقف الاعتراض إجراءً مؤقتًا لازمًا لحماية الأعضاء.</li>
+      <li>يُمنع الانتقام من مقدّم البلاغ أو الشهود أو من يطلب مراجعة القرار بحسن نية.</li>
+    </ol>
+  </template>
+
+  <template id="tpl-final">
+    <p>
+      تسري هذه اللائحة على أعضاء المجموعات ومشرفيها، وتُنشر بحيث يمكن الرجوع إليها.
+      أي تعديل جوهري عليها يُعلن بوضوح مع تاريخ بدء تطبيقه.
+      الغاية من القواعد حماية الأعضاء وتنظيم المساحة، لا تصعيد الخلافات أو فرض عقوبة بلا سبب موثّق.
+    </p>
+  </template>
+
+  <template id="tpl-contact">
+    <p>لأي استفسار أو بلاغ أو اعتراض رسمي، استخدم الجروب الرسمي التالي على واتساب:</p>
+
+    <div class="contact-links">
+      <a href="https://chat.whatsapp.com/ECn6F68sCT28peJ1XwKS3O?s=cl&amp;p=a&amp;iam=2"
+         target="_blank" rel="noopener noreferrer"
+         class="contact-link">
+        <span class="contact-icon" aria-hidden="true">📋</span>
+        <span class="contact-text">
+          <strong>تقديم بلاغ رسمي</strong>
+          <small>افتح الجروب الرسمي على واتساب</small>
+        </span>
+        <span class="contact-arrow" aria-hidden="true">←</span>
+      </a>
+
+      <a href="https://chat.whatsapp.com/ECn6F68sCT28peJ1XwKS3O?s=cl&amp;p=a&amp;iam=2"
+         target="_blank" rel="noopener noreferrer"
+         class="contact-link">
+        <span class="contact-icon" aria-hidden="true">⚖️</span>
+        <span class="contact-text">
+          <strong>قناة الاعتراضات والاستئناف</strong>
+          <small>افتح الجروب الرسمي على واتساب</small>
+        </span>
+        <span class="contact-arrow" aria-hidden="true">←</span>
+      </a>
+    </div>
+
+    <div class="note">
+      <strong>تنبيه:</strong> البلاغات والاعتراضات تُقدَّم عبر الجروب الرسمي فقط، ولا تُناقش تفاصيلها داخل المجموعة حفظًا لخصوصية الأطراف.
+    </div>
+  </template>
+
+  <script>
+  (function () {
+    'use strict';
+
+    /* ========== 1) بيانات الأقسام ========== */
+    var SECTIONS = [
+      { id: 'principles',  title: 'المبادئ العامة',     icon: '⚖️', desc: 'القواعد الإرشادية الأساسية التي تُبنى عليها كل القوانين' },
+      { id: 'rules',       title: 'القواعد الأساسية',    icon: '📜', desc: 'عشر قواعد تُطبّق على جميع المجموعات بلا استثناء' },
+      { id: 'extra',       title: 'قواعد إضافية',        icon: '➕', desc: 'قواعد تُضاف بحسب نوع المجموعة: شباب، بنات، مختلط' },
+      { id: 'actions',     title: 'مستويات الإجراءات',   icon: '📊', desc: 'التدرج في التعامل مع المخالفات من التنبيه إلى الإزالة' },
+      { id: 'penalties',   title: 'جدول العقوبات',       icon: '⚔️', desc: 'الإجراء المعتاد لكل نوع مخالفة في جدول موحّد' },
+      { id: 'definitions', title: 'تعاريف هامة',         icon: '📖', desc: 'مصطلحات ومفاهيم أساسية للفهم الدقيق للائحة' },
+      { id: 'appeals',     title: 'الاستئناف',           icon: '🔁', desc: 'حق العضو في الاعتراض على القرارات عبر القنوات الرسمية' },
+      { id: 'final',       title: 'قاعدة ختامية',        icon: '📌', desc: 'الأحكام العامة ونطاق سريان اللائحة' },
+      { id: 'contact',     title: 'تواصل معنا',          icon: '📞', desc: 'القنوات الرسمية للتواصل والبلاغات والاعتراضات' }
+    ];
+    var SECTION_MAP = {}, SECTION_ORDER = [];
+    SECTIONS.forEach(function (s) { SECTION_MAP[s.id] = s; SECTION_ORDER.push(s.id); });
+
+    /* ========== 2) المراجع ========== */
+    var body = document.body;
+    var viewHome = document.getElementById('viewHome');
+    var viewSection = document.getElementById('viewSection');
+    var sectionHeader = document.getElementById('sectionHeader');
+    var sectionContent = document.getElementById('sectionContentWrap');
+    var prevNext = document.getElementById('prevNext');
+    var breadcrumb = document.getElementById('breadcrumb');
+    var sidebarNav = document.getElementById('sidebarNav');
+    var cardsGrid = document.getElementById('cardsGrid');
+    var progressBar = document.getElementById('progressBar');
+    var toTop = document.getElementById('toTop');
+    var toast = document.getElementById('toast');
+    var themeBtn = document.getElementById('themeBtn');
+    var metaTheme = document.getElementById('metaTheme');
+    var sidebar = document.getElementById('sidebar');
+    var backdrop = document.getElementById('backdrop');
+    var sidebarToggle = document.getElementById('sidebarToggle');
+    var sidebarClose = document.getElementById('sidebarClose');
+    var searchOverlay = document.getElementById('searchOverlay');
+    var searchInput = document.getElementById('searchInput');
+    var searchResults = document.getElementById('searchResults');
+    var searchBtn = document.getElementById('searchBtn');
+
+    /* ========== 3) بناء الواجهة ========== */
+    function buildSidebar() {
+      var html = '<li><a href="#home" data-nav="home"><span class="ico">🏠</span><span>الرئيسية</span></a></li>';
+      SECTIONS.forEach(function (s) {
+        html += '<li><a href="#' + s.id + '" data-nav="' + s.id + '">' +
+          '<span class="ico">' + s.icon + '</span><span>' + s.title + '</span>' +
+          '<span class="bookmark-dot" data-bookmark="' + s.id + '"></span></a></li>';
+      });
+      sidebarNav.innerHTML = html;
+    }
+    function buildCards() {
+      var html = '';
+      SECTIONS.forEach(function (s) {
+        html += '<a href="#' + s.id + '" class="card" data-nav="' + s.id + '">' +
+          '<div class="ico" aria-hidden="true">' + s.icon + '</div>' +
+          '<h3>' + s.title + '</h3><p>' + s.desc + '</p>' +
+          '<span class="arrow">اقرأ القسم ←</span></a>';
+      });
+      cardsGrid.innerHTML = html;
+    }
+
+    /* ========== 4) الراوتر ========== */
+    function getHash() {
+      var h = (location.hash || '').replace(/^#/, '');
+      return h || 'home';
+    }
+    function route() {
+      var hash = getHash();
+      if (hash !== 'home' && !SECTION_MAP[hash]) showHome();
+      else if (hash === 'home') showHome();
+      else showSection(hash);
+      closeSidebar();
+      closeSearch();
+    }
+    function navigate(hash) {
+      if (location.hash === '#' + hash) route();
+      else location.hash = hash;
+    }
+
+    /* ========== 5) الرئيسية ========== */
+    function showHome() {
+      viewHome.classList.remove('hidden');
+      viewSection.classList.add('hidden');
+      document.title = 'مملكة شيرو — القوانين واللائحة التنفيذية';
+      breadcrumb.innerHTML = '';
+      updateActiveNav('home');
+      updateBookmarksUI();
+      updateProgress();
+      window.scrollTo(0, 0);
+    }
+
+    /* ========== 6) قسم ========== */
+    function showSection(id) {
+      var s = SECTION_MAP[id];
+      if (!s) { showHome(); return; }
+      viewHome.classList.add('hidden');
+      viewSection.classList.remove('hidden');
+      var idx = SECTION_ORDER.indexOf(id);
+
+      sectionHeader.innerHTML =
+        '<div class="meta">القسم ' + (idx + 1) + ' من ' + SECTIONS.length + '</div>' +
+        '<h1>' + s.icon + ' ' + s.title + '</h1>' +
+        '<p class="section-desc">' + s.desc + '</p>';
+
+      sectionContent.innerHTML = '';
+      var tpl = document.getElementById('tpl-' + id);
+      if (tpl && tpl.content) {
+        sectionContent.appendChild(tpl.content.cloneNode(true));
+      } else {
+        sectionContent.innerHTML = '<p>تعذّر تحميل محتوى هذا القسم.</p>';
+      }
+
+      prevNext.innerHTML = '';
+      var prev = idx > 0 ? SECTION_MAP[SECTION_ORDER[idx - 1]] : null;
+      var next = idx < SECTION_ORDER.length - 1 ? SECTION_MAP[SECTION_ORDER[idx + 1]] : null;
+      var prevHref = prev ? '#' + prev.id : '#home';
+      var prevTitle = prev ? (prev.icon + ' ' + prev.title) : '🏠 الرئيسية';
+      var nextHref = next ? '#' + next.id : '#home';
+      var nextTitle = next ? (next.icon + ' ' + next.title) : '🏠 الرئيسية';
+
+      prevNext.innerHTML =
+        '<a href="' + prevHref + '" class="prev" data-nav="' + (prev ? prev.id : 'home') + '">' +
+          '<span class="label">← السابق</span><span class="title">' + prevTitle + '</span></a>' +
+        '<a href="' + nextHref + '" class="next" data-nav="' + (next ? next.id : 'home') + '">' +
+          '<span class="label">التالي →</span><span class="title">' + nextTitle + '</span></a>';
+
+      renderBreadcrumb(id);
+      updateActiveNav(id);
+      document.title = s.title + ' — مملكة شيرو';
+      updateBookmarksUI();
+      updateProgress();
+      window.scrollTo(0, 0);
+    }
+
+    /* ========== 7) Breadcrumb ========== */
+    function renderBreadcrumb(id) {
+      if (!id || id === 'home') { breadcrumb.innerHTML = ''; return; }
+      var s = SECTION_MAP[id];
+      if (!s) { breadcrumb.innerHTML = ''; return; }
+      var bookmarks = getBookmarks();
+      var isB = bookmarks.indexOf(id) > -1;
+      breadcrumb.innerHTML =
+        '<a href="#home" data-nav="home">🏠 الرئيسية</a>' +
+        '<span class="sep">/</span>' +
+        '<span class="current">' + s.icon + ' ' + s.title + '</span>' +
+        '<div class="breadcrumb-actions">' +
+          '<button type="button" data-bookmark-toggle="' + id + '" aria-pressed="' + isB + '" title="المفضلة">' + (isB ? '★' : '☆') + '</button>' +
+          '<button type="button" data-share="' + id + '" title="نسخ الرابط">🔗</button>' +
+          '<button type="button" data-print="1" title="طباعة">🖨️</button>' +
+        '</div>';
+    }
+
+    /* ========== 8) Active Nav ========== */
+    function updateActiveNav(id) {
+      var links = sidebarNav.querySelectorAll('a[data-nav]');
+      for (var i = 0; i < links.length; i++) {
+        links[i].classList.toggle('active', links[i].getAttribute('data-nav') === id);
+      }
+    }
+
+    /* ========== 9) المفضلة ========== */
+    function getBookmarks() {
+      try { return JSON.parse(localStorage.getItem('shiro-bookmarks') || '[]'); }
+      catch (e) { return []; }
+    }
+    function saveBookmarks(b) {
+      try { localStorage.setItem('shiro-bookmarks', JSON.stringify(b)); } catch (e) {}
+    }
+    function toggleBookmark(id) {
+      var b = getBookmarks(), i = b.indexOf(id);
+      if (i > -1) { b.splice(i, 1); showToast('أُزيل من المفضلة'); }
+      else { b.push(id); showToast('أُضيف إلى المفضلة ★'); }
+      saveBookmarks(b);
+      updateBookmarksUI();
+      if (getHash() === id) renderBreadcrumb(id);
+    }
+    function updateBookmarksUI() {
+      var b = getBookmarks();
+      var dots = sidebarNav.querySelectorAll('[data-bookmark]');
+      for (var i = 0; i < dots.length; i++) {
+        dots[i].textContent = b.indexOf(dots[i].getAttribute('data-bookmark')) > -1 ? '★' : '';
+      }
+      var toggleBtn = breadcrumb.querySelector('[data-bookmark-toggle]');
+      if (toggleBtn) {
+        var id = toggleBtn.getAttribute('data-bookmark-toggle');
+        var isB = b.indexOf(id) > -1;
+        toggleBtn.textContent = isB ? '★' : '☆';
+        toggleBtn.setAttribute('aria-pressed', String(isB));
+      }
+    }
+
+    /* ========== 10) Toast ========== */
+    var toastTimer;
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+    }
+
+    /* ========== 11) الثيم ========== */
+    function getSavedTheme() {
+      try { return localStorage.getItem('shiro-theme'); } catch (e) { return null; }
+    }
+    function setSavedTheme(v) {
+      try { localStorage.setItem('shiro-theme', v); } catch (e) {}
+    }
+    function applyTheme(mode) {
+      var isLight = mode === 'light';
+      body.classList.toggle('light', isLight);
+      themeBtn.textContent = isLight ? '🌙' : '☀️';
+      themeBtn.setAttribute('aria-pressed', String(isLight));
+      themeBtn.setAttribute('aria-label', isLight ? 'تفعيل الوضع الداكن' : 'تفعيل الوضع الفاتح');
+      if (metaTheme) metaTheme.setAttribute('content', isLight ? '#f1eee6' : '#090b10');
+    }
+    var mqTheme = window.matchMedia('(prefers-color-scheme: light)');
+    var savedTheme = getSavedTheme();
+    applyTheme(savedTheme || (mqTheme.matches ? 'light' : 'dark'));
+
+    /* ========== 12) حجم الخط ========== */
+    function getSavedSize() {
+      try { return localStorage.getItem('shiro-font') || 'normal'; } catch (e) { return 'normal'; }
+    }
+    function setSavedSize(v) {
+      try { localStorage.setItem('shiro-font', v); } catch (e) {}
+    }
+    function applyFontSize(size) {
+      body.classList.remove('font-small', 'font-normal', 'font-large');
+      body.classList.add('font-' + size);
+      var label = document.getElementById('fontSizeLabel');
+      if (label) label.textContent = size === 'small' ? 'صغير' : size === 'large' ? 'كبير' : 'عادي';
+    }
+    applyFontSize(getSavedSize());
+
+    /* ========== 13) Progress + To Top ========== */
+    function updateProgress() {
+      var h = document.documentElement.scrollHeight - window.innerHeight;
+      var pct = h > 0 ? (window.scrollY / h) * 100 : 0;
+      progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+      if (window.scrollY > 400) toTop.classList.add('show');
+      else toTop.classList.remove('show');
+    }
+
+    /* ========== 14) البحث ========== */
+    var searchIndex = [];
+    function buildSearchIndex() {
+      SECTIONS.forEach(function (s) {
+        var tpl = document.getElementById('tpl-' + s.id);
+        if (!tpl || !tpl.content) return;
+        var items = tpl.content.querySelectorAll('li, p, td');
+        for (var i = 0; i < items.length; i++) {
+          var text = items[i].textContent.replace(/\s+/g, ' ').trim();
+          if (text.length < 4) continue;
+          searchIndex.push({ section: s.id, sectionTitle: s.title, text: text });
+        }
+      });
+    }
+    function escapeRegex(s) {
+      return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    }
+    function performSearch(q) {
+      q = (q || '').trim();
+      if (!q) {
+        searchResults.innerHTML = '<div class="search-empty">اكتب كلمة للبحث في كل الأقسام...</div>';
+        return;
+      }
+      var lower = q.toLowerCase(), matches = [];
+      for (var i = 0; i < searchIndex.length; i++) {
+        var item = searchIndex[i];
+        if (item.text.toLowerCase().indexOf(lower) > -1 ||
+            item.sectionTitle.toLowerCase().indexOf(lower) > -1) {
+          matches.push(item);
+          if (matches.length >= 30) break;
+        }
+      }
+      if (!matches.length) {
+        searchResults.innerHTML = '<div class="search-empty">لا نتائج مطابقة</div>';
+        return;
+      }
+      var re = new RegExp('(' + escapeRegex(q) + ')', 'gi');
+      var html = '';
+      for (var j = 0; j < matches.length; j++) {
+        var m = matches[j];
+        html += '<a href="#' + m.section + '" class="search-result" data-nav="' + m.section + '">' +
+          '<div class="sr-section">' + m.sectionTitle + '</div>' +
+          '<div class="sr-text">' + m.text.replace(re, '<mark>$1</mark>') + '</div></a>';
+      }
+      searchResults.innerHTML = html;
+    }
+
+    /* ========== 15) Search open/close ========== */
+    function openSearch() {
+      searchOverlay.classList.add('open');
+      if (!searchInput.value) performSearch('');
+      setTimeout(function () {
+        searchInput.focus();
+        searchInput.select();
+      }, 60);
+    }
+    function closeSearch() { searchOverlay.classList.remove('open'); }
+
+    /* ========== 16) Sidebar ========== */
+    function openSidebar() {
+      sidebar.classList.add('open');
+      backdrop.classList.add('open');
+      sidebarToggle.setAttribute('aria-expanded', 'true');
+    }
+    function closeSidebar() {
+      sidebar.classList.remove('open');
+      backdrop.classList.remove('open');
+      sidebarToggle.setAttribute('aria-expanded', 'false');
+    }
+
+    /* ========== 17) Share / Print ========== */
+    function shareLink() {
+      var url = location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(
+          function () { showToast('تم نسخ الرابط 🔗'); },
+          function () { fallbackCopy(url); }
+        );
+      } else fallbackCopy(url);
+    }
+    function fallbackCopy(text) {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position = 'fixed';
+      ta.style.opacity = '0'; ta.style.top = '0';
+      document.body.appendChild(ta);
+      ta.focus(); ta.select();
+      try { document.execCommand('copy'); showToast('تم نسخ الرابط 🔗'); }
+      catch (e) { showToast('تعذّر النسخ'); }
+      document.body.removeChild(ta);
+    }
+
+    /* ========== 18) الأحداث ========== */
+    document.addEventListener('click', function (e) {
+      var link = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+      if (!link) return;
+      var href = link.getAttribute('href');
+      if (!href || href === '#' || href === '#top') return;
+      var hash = href.slice(1);
+      if (hash !== 'home' && !SECTION_MAP[hash]) return;
+      e.preventDefault();
+      navigate(hash);
+    });
+
+    window.addEventListener('hashchange', route);
+    window.addEventListener('popstate', route);
+
+    searchBtn.addEventListener('click', openSearch);
+
+    themeBtn.addEventListener('click', function () {
+      var isLight = body.classList.contains('light');
+      applyTheme(isLight ? 'dark' : 'light');
+      setSavedTheme(isLight ? 'dark' : 'light');
+    });
+
+    var sizeBtns = document.querySelectorAll('.font-size-ctrl [data-size]');
+    for (var i = 0; i < sizeBtns.length; i++) {
+      sizeBtns[i].addEventListener('click', function () {
+        var s = this.getAttribute('data-size');
+        applyFontSize(s);
+        setSavedSize(s);
+      });
+    }
+
+    sidebarToggle.addEventListener('click', openSidebar);
+    sidebarClose.addEventListener('click', closeSidebar);
+    backdrop.addEventListener('click', closeSidebar);
+    toTop.addEventListener('click', function () { window.scrollTo(0, 0); });
+
+    searchInput.addEventListener('input', function (e) { performSearch(e.target.value); });
+    searchResults.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('a.search-result') : null;
+      if (a) closeSearch();
+    });
+    searchOverlay.addEventListener('click', function (e) {
+      if (e.target === searchOverlay) closeSearch();
+    });
+
+    breadcrumb.addEventListener('click', function (e) {
+      var t = e.target;
+      var bm = t.closest ? t.closest('[data-bookmark-toggle]') : null;
+      if (bm) { e.preventDefault(); toggleBookmark(bm.getAttribute('data-bookmark-toggle')); return; }
+      var sh = t.closest ? t.closest('[data-share]') : null;
+      if (sh) { e.preventDefault(); shareLink(); return; }
+      var pr = t.closest ? t.closest('[data-print]') : null;
+      if (pr) { e.preventDefault(); window.print(); return; }
+    });
+
+    var scrollTicking = false;
+    window.addEventListener('scroll', function () {
+      if (scrollTicking) return;
+      scrollTicking = true;
+      window.requestAnimationFrame(function () {
+        updateProgress();
+        scrollTicking = false;
+      });
+    }, { passive: true });
+
+    document.addEventListener('keydown', function (e) {
+      var inField = e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA');
+      if (e.key === 'Escape') {
+        if (searchOverlay.classList.contains('open')) { closeSearch(); e.preventDefault(); return; }
+        if (sidebar.classList.contains('open')) { closeSidebar(); e.preventDefault(); return; }
+        return;
+      }
+      if (inField) return;
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      if (e.key === '/') { e.preventDefault(); openSearch(); return; }
+      if (e.key === 'h') { e.preventDefault(); navigate('home'); return; }
+      var current = getHash();
+      var idx = current === 'home' ? -1 : SECTION_ORDER.indexOf(current);
+      if (e.key === 'j' && idx < SECTION_ORDER.length - 1) {
+        e.preventDefault(); navigate(SECTION_ORDER[idx + 1]);
+      }
+      if (e.key === 'k' && idx > 0) {
+        e.preventDefault(); navigate(SECTION_ORDER[idx - 1]);
+      }
+    });
+
+    /* ========== 19) تشغيل ========== */
+    buildSidebar();
+    buildCards();
+    buildSearchIndex();
+    route();
+    updateProgress();
+  })();
+  </script>
+</body>
+</html>
