@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>مملكة شيرو — القوانين واللائحة التنفيذية</title>
-  <meta name="description" content="اللائحة التنفيذية الموحّدة لمملكة شيرو: المبادئ العامة، القواعد الأساسية، مستويات الإجراءات، جدول العقوبات، والاستئناف.">
+  <meta name="description" content="اللائحة التنفيذية الموحّدة لمملكة شيرو: إعلان البراءة، النقابات الصافية، حرية الاختيار، العهد، أسبوع التهيئة، والرؤية المستقبلية.">
   <meta name="theme-color" content="#090b10" id="metaTheme">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Aref+Ruqaa:wght@400;700&family=Shippori+Mincho+B1:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Aref+Ruqaa:wght@400;700&family=Shippori+Mincho+B1:wght@400;500;700&family=Amiri+Quran&display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -42,6 +42,14 @@
 
       --whatsapp: #25d366;
       --whatsapp-soft: rgba(37, 211, 102, 0.10);
+
+      --halal: #71bf9a;
+      --halal-soft: rgba(113, 191, 154, 0.10);
+      --halal-strong: rgba(113, 191, 154, 0.35);
+
+      --haram: #d16b6b;
+      --haram-soft: rgba(209, 107, 107, 0.10);
+      --haram-strong: rgba(209, 107, 107, 0.35);
 
       --shadow: 0 4px 24px rgba(0, 0, 0, 0.45);
       --overlay: rgba(0, 0, 0, 0.75);
@@ -78,6 +86,14 @@
 
       --whatsapp: #128c7e;
       --whatsapp-soft: rgba(18, 140, 126, 0.08);
+
+      --halal: #3a8a63;
+      --halal-soft: rgba(58, 138, 99, 0.08);
+      --halal-strong: rgba(58, 138, 99, 0.30);
+
+      --haram: #b04b4b;
+      --haram-soft: rgba(176, 75, 75, 0.08);
+      --haram-strong: rgba(176, 75, 75, 0.30);
 
       --shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
       --overlay: rgba(241, 238, 230, 0.85);
@@ -130,7 +146,6 @@
       box-shadow: 0 0 12px var(--gold);
     }
 
-    /* ============ Top Bar ============ */
     .top-bar {
       background: var(--bg-topbar);
       color: var(--topbar-text);
@@ -179,14 +194,10 @@
       -webkit-tap-highlight-color: transparent;
     }
     .icon-btn:hover {
-      background: var(--gold-soft);
-      color: var(--gold);
-      border-color: var(--gold-strong);
+      background: var(--gold-soft); color: var(--gold); border-color: var(--gold-strong);
     }
     .icon-btn[aria-pressed="true"] {
-      background: var(--gold-soft);
-      color: var(--gold);
-      border-color: var(--gold-strong);
+      background: var(--gold-soft); color: var(--gold); border-color: var(--gold-strong);
     }
 
     .font-size-ctrl {
@@ -207,13 +218,10 @@
       cursor: default; border-right: 1px solid var(--border);
       border-left: 1px solid var(--border);
     }
-    .font-size-ctrl .val:hover {
-      background: transparent; color: var(--topbar-text);
-    }
+    .font-size-ctrl .val:hover { background: transparent; color: var(--topbar-text); }
 
     .sidebar-toggle { display: none; }
 
-    /* ============ Layout ============ */
     .layout {
       max-width: 1240px; margin: 0 auto; padding: 30px 20px 50px;
       display: grid; grid-template-columns: 260px 1fr; gap: 30px;
@@ -221,28 +229,22 @@
     }
     main { min-width: 0; min-height: 60vh; }
 
-    /* ============ Sidebar ============ */
     .sidebar {
       position: sticky; top: 80px;
       background: var(--bg-card);
-      -webkit-backdrop-filter: blur(14px);
-      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
       border: 1px solid var(--border);
       border-radius: 14px; padding: 18px 12px;
       max-height: calc(100vh - 100px); overflow-y: auto;
       transition: background .3s, border-color .3s;
-      scrollbar-width: thin;
-      scrollbar-color: var(--gold-strong) transparent;
+      scrollbar-width: thin; scrollbar-color: var(--gold-strong) transparent;
     }
     .sidebar::-webkit-scrollbar { width: 4px; }
-    .sidebar::-webkit-scrollbar-thumb {
-      background: var(--gold-strong); border-radius: 2px;
-    }
+    .sidebar::-webkit-scrollbar-thumb { background: var(--gold-strong); border-radius: 2px; }
     .sidebar h3 {
       font-family: "Shippori Mincho B1", serif;
       font-size: 11.5px; font-weight: 700;
-      color: var(--text-muted);
-      margin: 0 12px 10px; letter-spacing: 0.15em;
+      color: var(--text-muted); margin: 0 12px 10px; letter-spacing: 0.15em;
     }
     .sidebar ul { list-style: none; }
     .sidebar li { margin-bottom: 3px; }
@@ -255,191 +257,133 @@
     }
     .sidebar a:hover { background: var(--gold-soft); color: var(--gold); }
     .sidebar a.active {
-      background: var(--nav-active-bg);
-      color: var(--nav-active-text);
-      font-weight: 700;
-      box-shadow: inset 2px 0 0 var(--gold);
+      background: var(--nav-active-bg); color: var(--nav-active-text);
+      font-weight: 700; box-shadow: inset 2px 0 0 var(--gold);
     }
     .sidebar a .ico {
       display: inline-block; width: 20px;
       text-align: center; font-size: 14px; flex-shrink: 0;
     }
-    .sidebar a .bookmark-dot {
-      margin-right: auto; color: var(--gold); font-size: 11px;
-    }
+    .sidebar a .bookmark-dot { margin-right: auto; color: var(--gold); font-size: 11px; }
     .sidebar-close { display: none; }
 
-    /* ============ Home ============ */
     .home-hero {
       position: relative;
       background: var(--bg-card);
-      -webkit-backdrop-filter: blur(14px);
-      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
       border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 48px 36px 40px;
-      margin-bottom: 25px;
+      border-radius: 16px; padding: 48px 36px 40px; margin-bottom: 25px;
       transition: background .3s, border-color .3s;
-      box-shadow: var(--shadow);
-      overflow: hidden;
+      box-shadow: var(--shadow); overflow: hidden;
     }
     .home-hero::before {
-      content: "";
-      position: absolute;
-      top: -50%; left: 50%;
-      transform: translateX(-50%);
-      width: 700px; height: 700px;
+      content: ""; position: absolute; top: -50%; left: 50%;
+      transform: translateX(-50%); width: 700px; height: 700px;
       background: radial-gradient(circle, var(--hero-glow) 0%, transparent 60%);
       pointer-events: none;
     }
     .home-hero > * { position: relative; }
-
     .hero-jp {
-      font-family: "Shippori Mincho B1", serif;
-      font-size: 0.82rem;
-      letter-spacing: 0.4em;
-      color: var(--gold);
-      opacity: 0.55;
-      margin-bottom: 14px;
-      text-align: center;
+      font-family: "Shippori Mincho B1", serif; font-size: 0.82rem;
+      letter-spacing: 0.4em; color: var(--gold); opacity: 0.55;
+      margin-bottom: 14px; text-align: center;
     }
     .home-hero h1 {
       font-family: "Aref Ruqaa", serif;
       font-size: clamp(1.9rem, 4.5vw, 2.8rem);
-      color: var(--text-main);
-      margin-bottom: 16px;
-      font-weight: 700;
-      line-height: 1.4;
-      text-align: center;
+      color: var(--text-main); margin-bottom: 16px;
+      font-weight: 700; line-height: 1.4; text-align: center;
       background: linear-gradient(180deg, #ffffff 0%, #e6c988 55%, #c9a961 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
+      -webkit-background-clip: text; background-clip: text;
       -webkit-text-fill-color: transparent;
     }
     body.light .home-hero h1 {
       background: linear-gradient(180deg, #16161c 0%, #8a6e28 55%, #b8943f 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
+      -webkit-background-clip: text; background-clip: text;
       -webkit-text-fill-color: transparent;
     }
     .hero-divider {
-      display: flex; align-items: center;
-      justify-content: center; gap: 14px;
-      margin: 0 auto 22px;
-      max-width: 260px;
-      color: var(--gold);
+      display: flex; align-items: center; justify-content: center;
+      gap: 14px; margin: 0 auto 22px; max-width: 260px; color: var(--gold);
     }
-    .hero-divider::before,
-    .hero-divider::after {
+    .hero-divider::before, .hero-divider::after {
       content: ""; flex: 1; height: 1px;
       background: linear-gradient(90deg, transparent, var(--gold), transparent);
       opacity: 0.4;
     }
-    .hero-divider span {
-      font-size: 0.7rem; letter-spacing: 0.4em; opacity: 0.7;
-    }
+    .hero-divider span { font-size: 0.7rem; letter-spacing: 0.4em; opacity: 0.7; }
     .home-hero p {
-      color: var(--text-secondary);
-      max-width: 760px;
-      margin: 0 auto 24px;
-      text-align: center;
-      font-size: 1rem;
-      line-height: 1.9;
+      color: var(--text-secondary); max-width: 760px; margin: 0 auto 24px;
+      text-align: center; font-size: 1rem; line-height: 1.9;
     }
     .home-hero .meta-line {
-      display: flex; gap: 18px; flex-wrap: wrap;
-      justify-content: center;
+      display: flex; gap: 18px; flex-wrap: wrap; justify-content: center;
       font-size: 13px; color: var(--text-muted);
-      padding-top: 20px;
-      border-top: 1px solid var(--border-soft);
+      padding-top: 20px; border-top: 1px solid var(--border-soft);
     }
 
     .home-title {
       font-family: "Tajawal", sans-serif;
-      font-size: 17px; font-weight: 700;
-      color: var(--text-main);
-      margin: 32px 0 18px;
-      padding-right: 14px;
-      border-right: 3px solid var(--gold);
-      line-height: 1.4;
+      font-size: 17px; font-weight: 700; color: var(--text-main);
+      margin: 32px 0 18px; padding-right: 14px;
+      border-right: 3px solid var(--gold); line-height: 1.4;
     }
 
     .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
       gap: 14px;
     }
     .card {
       background: var(--bg-card);
-      -webkit-backdrop-filter: blur(10px);
-      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 20px;
-      text-decoration: none;
-      color: var(--text-main);
+      border-radius: 14px; padding: 20px;
+      text-decoration: none; color: var(--text-main);
       transition: transform .25s, border-color .25s, box-shadow .25s;
       display: flex; flex-direction: column; gap: 8px;
       position: relative; overflow: hidden;
       -webkit-tap-highlight-color: transparent;
     }
     .card::before {
-      content: ''; position: absolute;
-      top: 0; right: 0; width: 2px; height: 100%;
-      background: var(--gold);
-      transform: scaleY(0); transform-origin: top;
-      transition: transform .3s;
+      content: ''; position: absolute; top: 0; right: 0;
+      width: 2px; height: 100%; background: var(--gold);
+      transform: scaleY(0); transform-origin: top; transition: transform .3s;
     }
     .card:hover {
-      border-color: var(--gold-strong);
-      transform: translateY(-3px);
+      border-color: var(--gold-strong); transform: translateY(-3px);
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
     }
     .card:hover::before { transform: scaleY(1); }
-    .card .ico {
-      font-size: 26px; line-height: 1;
-      margin-bottom: 6px; color: var(--gold);
-    }
+    .card .ico { font-size: 26px; line-height: 1; margin-bottom: 6px; color: var(--gold); }
     .card h3 {
       font-family: "Tajawal", sans-serif;
-      font-size: 16px; font-weight: 700;
-      color: var(--text-main); margin: 0;
+      font-size: 16px; font-weight: 700; color: var(--text-main); margin: 0;
     }
-    .card p {
-      font-size: 13px; color: var(--text-muted);
-      margin: 0; line-height: 1.65;
-    }
+    .card p { font-size: 13px; color: var(--text-muted); margin: 0; line-height: 1.65; }
     .card .arrow {
       margin-top: auto; padding-top: 6px;
       color: var(--gold); font-weight: 700; font-size: 12.5px;
     }
 
-    /* ============ Breadcrumb ============ */
     .breadcrumb {
       display: flex; align-items: center; gap: 8px;
       font-size: 13px; color: var(--text-muted);
       margin-bottom: 16px; flex-wrap: wrap;
     }
     .breadcrumb a {
-      color: var(--text-muted); text-decoration: none;
-      transition: color .2s;
+      color: var(--text-muted); text-decoration: none; transition: color .2s;
     }
     .breadcrumb a:hover { color: var(--gold); }
     .breadcrumb .sep { opacity: .4; }
     .breadcrumb .current {
-      color: var(--text-main); font-weight: 600;
-      font-family: "Tajawal", sans-serif;
+      color: var(--text-main); font-weight: 600; font-family: "Tajawal", sans-serif;
     }
     .breadcrumb-actions { margin-right: auto; display: flex; gap: 6px; }
     .breadcrumb-actions button {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      color: var(--text-secondary);
-      padding: 5px 10px;
-      border-radius: 6px; cursor: pointer;
-      font-family: inherit; font-size: 13px;
-      display: inline-flex; align-items: center;
-      gap: 4px; transition: all .2s;
+      background: var(--bg-card); border: 1px solid var(--border);
+      color: var(--text-secondary); padding: 5px 10px;
+      border-radius: 6px; cursor: pointer; font-family: inherit; font-size: 13px;
+      display: inline-flex; align-items: center; gap: 4px; transition: all .2s;
       min-width: 34px; justify-content: center;
       -webkit-tap-highlight-color: transparent;
     }
@@ -450,191 +394,580 @@
       background: var(--gold); color: #0a0a0f; border-color: var(--gold);
     }
 
-    /* ============ Section view ============ */
     .section-header {
       position: relative;
       background: var(--bg-card);
-      -webkit-backdrop-filter: blur(14px);
-      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 30px 32px;
-      margin-bottom: 20px;
+      border-radius: 14px; padding: 30px 32px; margin-bottom: 20px;
       transition: background .3s, border-color .3s;
-      box-shadow: var(--shadow);
-      overflow: hidden;
+      box-shadow: var(--shadow); overflow: hidden;
     }
     .section-header::after {
-      content: "";
-      position: absolute;
-      top: 0; right: 0;
+      content: ""; position: absolute; top: 0; right: 0;
       width: 180px; height: 180px;
       background: radial-gradient(circle at top right, var(--gold-soft), transparent 70%);
       pointer-events: none;
     }
     .section-header .meta {
       font-family: "Shippori Mincho B1", serif;
-      font-size: 11px; color: var(--gold);
-      font-weight: 700; margin-bottom: 8px;
-      letter-spacing: 0.2em;
-      opacity: 0.85;
+      font-size: 11px; color: var(--gold); font-weight: 700;
+      margin-bottom: 8px; letter-spacing: 0.2em; opacity: 0.85;
     }
     .section-header h1 {
       font-family: "Aref Ruqaa", serif;
       font-size: clamp(1.6rem, 3.5vw, 2rem);
-      color: var(--text-main);
-      font-weight: 700;
-      line-height: 1.4;
-      margin: 0 0 8px;
+      color: var(--text-main); font-weight: 700;
+      line-height: 1.4; margin: 0 0 8px;
     }
     .section-header .section-desc {
-      font-size: 14px; color: var(--text-muted);
-      margin: 0; line-height: 1.7;
+      font-size: 14px; color: var(--text-muted); margin: 0; line-height: 1.7;
     }
 
     .section-content {
       background: var(--bg-card);
-      -webkit-backdrop-filter: blur(14px);
-      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 30px 32px;
-      margin-bottom: 20px;
+      border-radius: 14px; padding: 30px 32px; margin-bottom: 20px;
       transition: background .3s, border-color .3s;
     }
     .section-content h2 {
       font-family: "Tajawal", sans-serif;
-      font-size: 19px; font-weight: 700;
-      color: var(--text-main);
+      font-size: 19px; font-weight: 700; color: var(--text-main);
       border-right: 3px solid var(--gold);
-      padding-right: 14px;
-      margin-bottom: 20px; line-height: 1.5;
+      padding-right: 14px; margin-bottom: 20px; line-height: 1.5;
     }
     .section-content h3 {
       font-family: "Tajawal", sans-serif;
-      font-size: 16.5px; font-weight: 700;
-      color: var(--gold-hover);
-      margin: 26px 0 12px;
-      padding-right: 10px;
+      font-size: 16.5px; font-weight: 700; color: var(--gold-hover);
+      margin: 26px 0 12px; padding-right: 10px;
       border-right: 2px solid var(--border);
     }
-    .section-content p,
-    .section-content li {
-      color: var(--text-secondary);
-      margin-bottom: 8px;
+    .section-content p, .section-content li {
+      color: var(--text-secondary); margin-bottom: 8px;
     }
-    .section-content ul,
-    .section-content ol {
+    .section-content ul, .section-content ol {
       padding-right: 22px; margin-bottom: 12px;
     }
     .section-content li { margin-bottom: 10px; }
-    .section-content strong {
-      color: var(--text-main); font-weight: 700;
-    }
+    .section-content strong { color: var(--text-main); font-weight: 700; }
 
-    /* Table */
     .table-wrap {
-      width: 100%; overflow-x: auto;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      margin: 18px 0;
+      width: 100%; overflow-x: auto; border-radius: 10px;
+      border: 1px solid var(--border); margin: 18px 0;
       -webkit-overflow-scrolling: touch;
     }
-    table {
-      width: 100%; border-collapse: collapse;
-      font-size: 14.5px; min-width: 500px;
-    }
+    table { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 500px; }
     caption {
-      caption-side: top; text-align: right;
-      padding: 10px 4px; font-size: 13px;
-      color: var(--text-muted);
+      caption-side: top; text-align: right; padding: 10px 4px;
+      font-size: 13px; color: var(--text-muted);
     }
     th, td {
       border: 1px solid var(--border-soft);
-      padding: 13px 14px;
-      text-align: right; vertical-align: top;
+      padding: 13px 14px; text-align: right; vertical-align: top;
     }
     th {
-      background: var(--table-header-bg);
-      color: var(--gold);
+      background: var(--table-header-bg); color: var(--gold);
       font-weight: 700; white-space: nowrap;
-      font-family: "Tajawal", sans-serif;
-      font-size: 14px;
+      font-family: "Tajawal", sans-serif; font-size: 14px;
     }
     tbody tr:nth-child(even) { background: var(--table-even); }
     tbody tr:hover { background: var(--gold-soft); }
     td { color: var(--text-secondary); }
 
-    /* Note */
     .note {
-      background: var(--note-bg);
-      color: var(--text-secondary);
-      border: 1px solid var(--border);
-      border-right: 3px solid var(--gold);
-      padding: 18px 22px;
-      border-radius: 10px;
-      margin: 20px 0; font-size: 14.5px;
-      line-height: 1.8;
+      background: var(--note-bg); color: var(--text-secondary);
+      border: 1px solid var(--border); border-right: 3px solid var(--gold);
+      padding: 18px 22px; border-radius: 10px;
+      margin: 20px 0; font-size: 14.5px; line-height: 1.8;
     }
     .note strong { color: var(--gold); }
 
-    /* ===== أزرار التواصل / واتساب ===== */
-    .contact-links {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      margin: 22px 0;
-    }
+    .contact-links { display: flex; flex-direction: column; gap: 12px; margin: 22px 0; }
     .contact-link {
-      display: flex;
-      align-items: center;
-      gap: 14px;
+      display: flex; align-items: center; gap: 14px;
       padding: 16px 20px;
       background: linear-gradient(135deg, var(--whatsapp-soft), transparent);
       border: 1px solid rgba(37, 211, 102, 0.35);
-      border-radius: 12px;
-      text-decoration: none;
-      color: var(--text-main);
-      transition: all .25s ease;
-      -webkit-tap-highlight-color: transparent;
+      border-radius: 12px; text-decoration: none; color: var(--text-main);
+      transition: all .25s ease; -webkit-tap-highlight-color: transparent;
     }
     .contact-link:hover {
       border-color: var(--whatsapp);
       box-shadow: 0 4px 24px rgba(37, 211, 102, 0.22);
-      transform: translateY(-2px);
-      color: var(--text-main);
+      transform: translateY(-2px); color: var(--text-main);
     }
-    .contact-icon {
-      font-size: 1.8rem;
-      flex-shrink: 0;
-      line-height: 1;
-    }
+    .contact-icon { font-size: 1.8rem; flex-shrink: 0; line-height: 1; }
     .contact-text {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      gap: 3px;
-      min-width: 0;
+      flex: 1; display: flex; flex-direction: column; gap: 3px; min-width: 0;
     }
     .contact-text strong {
-      color: var(--text-main);
-      font-size: 15px;
-      font-weight: 700;
-      display: block;
+      color: var(--text-main); font-size: 15px; font-weight: 700; display: block;
     }
     .contact-text small {
-      color: var(--text-muted);
-      font-size: 12.5px;
-      display: block;
+      color: var(--text-muted); font-size: 12.5px; display: block;
     }
     .contact-arrow {
-      color: var(--whatsapp);
-      font-weight: 700;
-      font-size: 1.15rem;
-      flex-shrink: 0;
+      color: var(--whatsapp); font-weight: 700; font-size: 1.15rem; flex-shrink: 0;
     }
 
-    /* Prev/Next */
+    .declaration-box {
+      position: relative;
+      background: linear-gradient(135deg, rgba(209, 181, 116, 0.06), rgba(209, 181, 116, 0.02));
+      border: 1px solid var(--gold-strong);
+      border-radius: 14px; padding: 32px 28px 28px;
+      margin: 24px 0; overflow: hidden; text-align: center;
+    }
+    .declaration-box::before {
+      content: ""; position: absolute; top: 0; right: 0;
+      width: 200px; height: 200px;
+      background: radial-gradient(circle at top right, var(--gold-soft), transparent 70%);
+      pointer-events: none;
+    }
+    .declaration-box::after {
+      content: "「 」"; position: absolute; bottom: 8px; left: 16px;
+      font-family: "Shippori Mincho B1", serif; font-size: 2.5rem;
+      color: var(--gold); opacity: 0.08; pointer-events: none;
+    }
+    .declaration-jp {
+      font-family: "Shippori Mincho B1", serif; font-size: 0.72rem;
+      letter-spacing: 0.35em; color: var(--gold); opacity: 0.65;
+      margin-bottom: 14px;
+    }
+    .declaration-title {
+      font-family: "Aref Ruqaa", serif; font-size: 1.4rem;
+      font-weight: 700; color: var(--text-main); margin-bottom: 16px; line-height: 1.4;
+    }
+    .declaration-text {
+      font-size: 14.5px; color: var(--text-secondary); line-height: 2;
+      margin-bottom: 12px; text-align: justify; text-align-last: center;
+    }
+    .declaration-text:last-child { margin-bottom: 0; }
+    .declaration-divider {
+      display: flex; align-items: center; justify-content: center;
+      gap: 12px; margin: 16px auto; max-width: 180px;
+      color: var(--gold); opacity: 0.5;
+    }
+    .declaration-divider::before, .declaration-divider::after {
+      content: ""; flex: 1; height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+    .declaration-divider span { font-size: 0.8rem; }
+    .declaration-box.gold {
+      background: linear-gradient(135deg, rgba(209, 181, 116, 0.12), rgba(209, 181, 116, 0.04));
+      border-width: 2px;
+    }
+
+    .verse-box {
+      position: relative;
+      background: linear-gradient(135deg, rgba(209, 181, 116, 0.10), rgba(209, 181, 116, 0.03));
+      border: 2px solid var(--gold-strong);
+      border-radius: 14px; padding: 30px 34px 26px;
+      margin: 24px 0; text-align: center; overflow: hidden;
+    }
+    .verse-box::before {
+      content: "۞"; position: absolute; top: 12px; right: 16px;
+      font-size: 1.5rem; color: var(--gold); opacity: 0.35;
+    }
+    .verse-box::after {
+      content: "۞"; position: absolute; bottom: 12px; left: 16px;
+      font-size: 1.5rem; color: var(--gold); opacity: 0.35;
+    }
+    .verse-text {
+      font-family: "Amiri Quran", "Aref Ruqaa", serif;
+      font-size: clamp(1.1rem, 2.4vw, 1.35rem);
+      color: var(--text-main); line-height: 2.2;
+      margin-bottom: 16px; font-weight: 700; padding: 0 20px;
+    }
+    .verse-ref {
+      font-family: "Tajawal", sans-serif; font-size: 13px;
+      color: var(--gold); font-weight: 700; letter-spacing: 0.08em;
+      display: inline-block; padding: 4px 14px;
+      background: var(--gold-soft); border-radius: 20px;
+      border: 1px solid var(--gold-strong);
+    }
+    .verse-note {
+      font-size: 13.5px; color: var(--text-secondary);
+      margin-top: 18px; padding-top: 16px; line-height: 1.95;
+      border-top: 1px dashed var(--gold-strong); text-align: justify;
+    }
+    .verse-note strong { color: var(--gold); }
+
+    .join-condition-box {
+      background: linear-gradient(135deg, rgba(37, 211, 102, 0.06), rgba(37, 211, 102, 0.02));
+      border: 2px solid rgba(37, 211, 102, 0.35);
+      border-radius: 14px; padding: 24px 26px; margin: 20px 0;
+    }
+    .join-condition-box h4 {
+      font-family: "Aref Ruqaa", serif; font-size: 1.15rem;
+      font-weight: 700; color: var(--text-main); margin-bottom: 12px;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .join-condition-box h4 span { color: var(--whatsapp); font-size: 1.3rem; }
+    .join-condition-box p {
+      font-size: 14px; color: var(--text-secondary);
+      line-height: 1.95; margin-bottom: 10px;
+    }
+    .join-condition-box strong { color: var(--text-main); }
+
+    .freedom-box {
+      background: linear-gradient(135deg, rgba(113, 191, 154, 0.08), transparent);
+      border: 1.5px solid var(--halal-strong);
+      border-radius: 14px; padding: 24px 26px; margin: 20px 0;
+    }
+    .freedom-box h4 {
+      font-family: "Aref Ruqaa", serif; font-size: 1.15rem;
+      color: var(--text-main); margin-bottom: 12px;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .freedom-box h4 span { font-size: 1.3rem; color: var(--halal); }
+    .freedom-box p {
+      font-size: 14px; line-height: 1.95;
+      color: var(--text-secondary); margin-bottom: 10px;
+    }
+    .freedom-box strong { color: var(--text-main); }
+    .freedom-box .verse-inline {
+      display: block; text-align: center;
+      font-family: "Amiri Quran", "Aref Ruqaa", serif;
+      font-size: 1.1rem; color: var(--gold);
+      padding: 14px 16px; margin: 14px 0;
+      background: var(--gold-soft); border-radius: 10px;
+      border: 1px solid var(--gold-strong); line-height: 1.9;
+    }
+
+    .no-retreat-box {
+      background: linear-gradient(135deg, rgba(209, 107, 107, 0.10), transparent);
+      border: 2px solid var(--haram-strong);
+      border-radius: 14px; padding: 24px 26px; margin: 20px 0;
+    }
+    .no-retreat-box h4 {
+      font-family: "Aref Ruqaa", serif; font-size: 1.15rem;
+      color: var(--haram); margin-bottom: 12px;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .no-retreat-box h4 span { font-size: 1.3rem; }
+    .no-retreat-box p {
+      font-size: 14px; line-height: 1.95;
+      color: var(--text-secondary); margin-bottom: 10px;
+    }
+    .no-retreat-box strong { color: var(--text-main); }
+    .no-retreat-box .verse-inline {
+      display: block; text-align: center;
+      font-family: "Amiri Quran", "Aref Ruqaa", serif;
+      font-size: 1.05rem; color: var(--haram);
+      padding: 14px 16px; margin: 14px 0;
+      background: rgba(209, 107, 107, 0.08); border-radius: 10px;
+      border: 1px solid var(--haram-strong); line-height: 1.9;
+    }
+
+    .grace-period-box {
+      background: linear-gradient(135deg, rgba(209, 181, 116, 0.10), transparent);
+      border: 2px solid var(--gold-strong);
+      border-radius: 14px; padding: 24px 26px; margin: 20px 0;
+    }
+    .grace-period-box h4 {
+      font-family: "Aref Ruqaa", serif; font-size: 1.15rem;
+      color: var(--gold); margin-bottom: 14px;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .grace-period-box h4 span { font-size: 1.3rem; }
+    .grace-intro {
+      font-size: 14px; color: var(--text-secondary);
+      line-height: 1.95; margin-bottom: 14px;
+    }
+    .grace-intro strong { color: var(--text-main); }
+
+    .grace-timeline {
+      display: flex; flex-direction: column;
+      gap: 10px; margin-top: 14px;
+    }
+    .grace-step {
+      display: flex; gap: 14px; align-items: flex-start;
+      padding: 12px 14px;
+      background: rgba(255, 255, 255, 0.02);
+      border-radius: 10px; border: 1px solid var(--border-soft);
+    }
+    .grace-step-num {
+      width: 34px; height: 34px; border-radius: 50%;
+      background: var(--gold-soft); color: var(--gold);
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-family: "Shippori Mincho B1", serif;
+      flex-shrink: 0; border: 1.5px solid var(--gold-strong);
+      font-size: 14px;
+    }
+    .grace-step-content { flex: 1; }
+    .grace-step-content strong {
+      display: block; color: var(--text-main);
+      margin-bottom: 4px; font-size: 14px;
+    }
+    .grace-step-content span {
+      color: var(--text-secondary); font-size: 13px; line-height: 1.75;
+    }
+
+    .ease-box {
+      background: linear-gradient(135deg, rgba(209, 181, 116, 0.06), transparent);
+      border-right: 4px solid var(--gold);
+      padding: 20px 24px; margin: 20px 0;
+      border-radius: 10px;
+    }
+    .ease-box p {
+      font-size: 14px; line-height: 2;
+      color: var(--text-secondary); margin: 0;
+    }
+    .ease-box strong { color: var(--gold); }
+
+    /* ===== صندوق النقابات المختلطة المؤقتة ===== */
+    .temporary-mixed-box {
+      background: linear-gradient(135deg, rgba(209, 107, 107, 0.08), transparent);
+      border: 2px dashed var(--haram-strong);
+      border-radius: 14px;
+      padding: 26px 26px 22px;
+      margin: 22px 0;
+      position: relative;
+    }
+    .temporary-mixed-box::before {
+      content: "⚠";
+      position: absolute;
+      top: -14px;
+      right: 24px;
+      width: 28px;
+      height: 28px;
+      background: var(--haram);
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 700;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    }
+    .temporary-mixed-box h4 {
+      font-family: "Aref Ruqaa", serif;
+      font-size: 1.15rem;
+      color: var(--haram);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .temporary-mixed-box h4 span { font-size: 1.3rem; }
+    .temporary-mixed-box p {
+      font-size: 14px;
+      line-height: 1.95;
+      color: var(--text-secondary);
+      margin-bottom: 10px;
+    }
+    .temporary-mixed-box strong { color: var(--text-main); }
+    .temporary-mixed-box ul {
+      padding-right: 20px;
+      margin: 12px 0;
+    }
+    .temporary-mixed-box li {
+      font-size: 13.5px;
+      line-height: 1.85;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+    .temporary-mixed-box .warning-note {
+      margin-top: 14px;
+      padding: 12px 16px;
+      background: rgba(0, 0, 0, 0.15);
+      border-radius: 8px;
+      border-right: 3px solid var(--haram);
+      font-size: 13px;
+      line-height: 1.85;
+      color: var(--text-secondary);
+    }
+    body.light .temporary-mixed-box .warning-note {
+      background: rgba(209, 107, 107, 0.06);
+    }
+
+    /* ===== صندوق الرؤية الاستراتيجية ===== */
+    .strategic-vision-box {
+      position: relative;
+      background: linear-gradient(135deg, rgba(209, 181, 116, 0.12), rgba(209, 181, 116, 0.03));
+      border: 2px solid var(--gold);
+      border-radius: 16px;
+      padding: 36px 28px 28px;
+      margin: 32px 0;
+      overflow: hidden;
+      box-shadow: 0 4px 24px rgba(209, 181, 116, 0.10);
+    }
+    .strategic-vision-box::before {
+      content: "王国シロ · 未来計画";
+      position: absolute;
+      top: 14px;
+      left: 20px;
+      font-family: "Shippori Mincho B1", serif;
+      font-size: 10px;
+      color: var(--gold);
+      letter-spacing: 0.3em;
+      opacity: 0.55;
+    }
+    .strategic-vision-box::after {
+      content: "";
+      position: absolute;
+      bottom: -60px;
+      right: -60px;
+      width: 200px;
+      height: 200px;
+      background: radial-gradient(circle, var(--gold-soft), transparent 70%);
+      pointer-events: none;
+    }
+    .strategic-vision-box > h3 {
+      font-family: "Aref Ruqaa", serif;
+      font-size: 1.5rem;
+      color: var(--text-main);
+      text-align: center;
+      margin: 0 0 8px;
+      border: none;
+      padding: 0;
+      position: relative;
+      z-index: 1;
+    }
+    .strategic-vision-box .vision-subtitle {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--gold);
+      letter-spacing: 0.15em;
+      margin-bottom: 24px;
+      font-weight: 600;
+      position: relative;
+      z-index: 1;
+    }
+
+    .phase-timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 16px;
+      position: relative;
+      z-index: 1;
+    }
+    .phase-card {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      padding: 18px 20px;
+      background: var(--bg-card);
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      position: relative;
+      transition: all .25s ease;
+    }
+    .phase-card:hover {
+      border-color: var(--gold-strong);
+      transform: translateX(-4px);
+    }
+    .phase-num {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: var(--gold-soft);
+      border: 2px solid var(--gold);
+      color: var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Shippori Mincho B1", serif;
+      font-size: 16px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .phase-content { flex: 1; min-width: 0; }
+    .phase-title {
+      font-family: "Tajawal", sans-serif;
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .phase-badge {
+      font-size: 10px;
+      padding: 3px 9px;
+      border-radius: 10px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      font-family: "Tajawal", sans-serif;
+    }
+    .phase-badge.current {
+      background: var(--gold-soft);
+      color: var(--gold);
+      border: 1px solid var(--gold-strong);
+    }
+    .phase-badge.next {
+      background: rgba(113, 191, 154, 0.12);
+      color: var(--halal);
+      border: 1px solid var(--halal-strong);
+    }
+    .phase-badge.final {
+      background: rgba(209, 181, 116, 0.20);
+      color: var(--gold-hover);
+      border: 1px solid var(--gold);
+    }
+    .phase-desc {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      line-height: 1.85;
+    }
+    .phase-desc strong { color: var(--text-main); }
+    .phase-desc ul {
+      margin: 6px 0 0;
+      padding-right: 18px;
+    }
+    .phase-desc li {
+      font-size: 13px;
+      line-height: 1.8;
+      color: var(--text-secondary);
+      margin-bottom: 4px;
+    }
+
+    .phase-arrow {
+      text-align: center;
+      color: var(--gold);
+      font-size: 1.2rem;
+      opacity: 0.5;
+      margin: -8px 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    .halal-haram-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 14px; margin: 20px 0;
+    }
+    .hh-card {
+      border-radius: 14px; padding: 20px 22px;
+      position: relative; overflow: hidden;
+    }
+    .hh-card h4 {
+      font-family: "Tajawal", sans-serif; font-size: 15.5px;
+      font-weight: 700; margin-bottom: 12px;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .hh-card h4 span { font-size: 1.3rem; }
+    .hh-card ul { padding-right: 18px; margin: 0; }
+    .hh-card li {
+      font-size: 13.5px; line-height: 1.75; margin-bottom: 6px;
+    }
+    .hh-card.halal {
+      background: var(--halal-soft);
+      border: 1.5px solid var(--halal-strong);
+    }
+    .hh-card.halal h4 { color: var(--halal); }
+    .hh-card.halal li { color: var(--text-secondary); }
+    .hh-card.haram {
+      background: var(--haram-soft);
+      border: 1.5px solid var(--haram-strong);
+    }
+    .hh-card.haram h4 { color: var(--haram); }
+    .hh-card.haram li { color: var(--text-secondary); }
+
     .prev-next {
       display: flex; justify-content: space-between;
       gap: 14px; margin-top: 24px; flex-wrap: wrap;
@@ -642,21 +975,14 @@
     .prev-next a {
       flex: 1; min-width: 0;
       background: var(--bg-card);
-      -webkit-backdrop-filter: blur(10px);
-      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 16px 20px;
-      text-decoration: none;
-      color: var(--text-main);
-      transition: all .2s;
-      display: flex; flex-direction: column; gap: 4px;
+      border-radius: 12px; padding: 16px 20px;
+      text-decoration: none; color: var(--text-main);
+      transition: all .2s; display: flex; flex-direction: column; gap: 4px;
       -webkit-tap-highlight-color: transparent;
     }
-    .prev-next a:hover {
-      border-color: var(--gold-strong);
-      transform: translateY(-2px);
-    }
+    .prev-next a:hover { border-color: var(--gold-strong); transform: translateY(-2px); }
     .prev-next a .label {
       font-family: "Shippori Mincho B1", serif;
       font-size: 10.5px; color: var(--text-muted);
@@ -664,33 +990,25 @@
     }
     .prev-next a .title {
       font-family: "Tajawal", sans-serif;
-      font-size: 14.5px; font-weight: 700;
-      color: var(--text-main);
+      font-size: 14.5px; font-weight: 700; color: var(--text-main);
       overflow: hidden; text-overflow: ellipsis;
     }
     .prev-next a.next { text-align: left; }
 
-    /* ============ Search ============ */
     .search-overlay {
       position: fixed; inset: 0; background: var(--overlay);
-      -webkit-backdrop-filter: blur(6px);
-      backdrop-filter: blur(6px);
-      z-index: 500; display: none;
-      align-items: flex-start;
-      justify-content: center;
-      padding: 60px 20px 20px;
+      -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+      z-index: 500; display: none; align-items: flex-start;
+      justify-content: center; padding: 60px 20px 20px;
     }
     .search-overlay.open { display: flex; }
     .search-box {
       background: var(--bg-card);
-      -webkit-backdrop-filter: blur(20px);
-      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      width: 100%; max-width: 640px;
+      border-radius: 14px; width: 100%; max-width: 640px;
       box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
-      overflow: hidden;
-      animation: slideDown .2s ease;
+      overflow: hidden; animation: slideDown .2s ease;
     }
     @keyframes slideDown {
       from { opacity: 0; transform: translateY(-15px); }
@@ -698,21 +1016,17 @@
     }
     .search-input-wrap {
       display: flex; align-items: center;
-      padding: 16px 20px;
-      border-bottom: 1px solid var(--border);
-      gap: 12px;
+      padding: 16px 20px; border-bottom: 1px solid var(--border); gap: 12px;
     }
     .search-input-wrap input {
-      flex: 1; background: transparent;
-      border: none; color: var(--text-main);
-      font-family: "Tajawal", sans-serif;
+      flex: 1; background: transparent; border: none;
+      color: var(--text-main); font-family: "Tajawal", sans-serif;
       font-size: 16px; outline: none; min-width: 0;
     }
     .search-input-wrap input::placeholder { color: var(--text-muted); }
     .search-input-wrap .ico { color: var(--gold); font-size: 18px; }
     .search-input-wrap kbd {
-      background: var(--bg-body);
-      border: 1px solid var(--border);
+      background: var(--bg-body); border: 1px solid var(--border);
       border-radius: 4px; padding: 2px 8px;
       font-size: 11px; color: var(--text-muted);
       font-family: monospace; flex-shrink: 0;
@@ -724,19 +1038,16 @@
       text-decoration: none; color: var(--text-main);
       transition: background .15s;
     }
-    .search-result:hover,
-    .search-result:focus {
+    .search-result:hover, .search-result:focus {
       background: var(--gold-soft); outline: none;
     }
     .search-result .sr-section {
       font-family: "Shippori Mincho B1", serif;
       font-size: 10.5px; color: var(--gold);
-      font-weight: 700; margin-bottom: 3px;
-      letter-spacing: 0.1em;
+      font-weight: 700; margin-bottom: 3px; letter-spacing: 0.1em;
     }
     .search-result .sr-text {
-      font-size: 13.5px; color: var(--text-secondary);
-      line-height: 1.6;
+      font-size: 13.5px; color: var(--text-secondary); line-height: 1.6;
     }
     .search-result mark {
       background: var(--gold); color: #0a0a0f;
@@ -747,25 +1058,19 @@
       color: var(--text-muted); font-size: 14px;
     }
     .search-hint {
-      padding: 10px 20px;
-      font-size: 11.5px; color: var(--text-muted);
-      background: var(--bg-body);
-      border-top: 1px solid var(--border);
+      padding: 10px 20px; font-size: 11.5px; color: var(--text-muted);
+      background: var(--bg-body); border-top: 1px solid var(--border);
       display: flex; gap: 16px; flex-wrap: wrap;
     }
     .search-hint kbd {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
+      background: var(--bg-card); border: 1px solid var(--border);
       border-radius: 3px; padding: 1px 6px;
       font-size: 10px; font-family: monospace;
     }
 
-    /* ============ Footer ============ */
     footer {
-      background: var(--bg-footer);
-      color: var(--text-muted);
-      padding: 28px 20px;
-      text-align: center; font-size: 13px;
+      background: var(--bg-footer); color: var(--text-muted);
+      padding: 28px 20px; text-align: center; font-size: 13px;
       border-top: 1px solid var(--border);
       transition: background .3s, border-color .3s;
     }
@@ -778,12 +1083,10 @@
     footer .copyright { font-size: 12px; }
     footer .footer-jp {
       font-family: "Shippori Mincho B1", serif;
-      color: var(--gold);
-      opacity: 0.5; margin-top: 6px;
+      color: var(--gold); opacity: 0.5; margin-top: 6px;
       font-size: 11px; letter-spacing: 0.15em;
     }
 
-    /* ============ To Top ============ */
     .to-top {
       position: fixed; bottom: 24px; left: 24px;
       width: 46px; height: 46px; border-radius: 50%;
@@ -792,41 +1095,32 @@
       cursor: pointer; display: flex;
       align-items: center; justify-content: center;
       box-shadow: 0 6px 24px rgba(0, 0, 0, 0.4);
-      opacity: 0; visibility: hidden;
-      transform: translateY(12px);
+      opacity: 0; visibility: hidden; transform: translateY(12px);
       transition: opacity .25s, transform .25s, visibility .25s, background .2s;
-      z-index: 90;
-      -webkit-tap-highlight-color: transparent;
+      z-index: 90; -webkit-tap-highlight-color: transparent;
     }
-    .to-top.show {
-      opacity: 1; visibility: visible; transform: translateY(0);
-    }
+    .to-top.show { opacity: 1; visibility: visible; transform: translateY(0); }
     .to-top:hover { background: var(--gold-hover); }
 
-    /* ============ Toast ============ */
     .toast {
       position: fixed; bottom: 24px; left: 50%;
       transform: translateX(-50%) translateY(100px);
       background: var(--gold); color: #0a0a0f;
-      padding: 10px 22px;
-      border-radius: 8px; font-weight: 700;
-      font-size: 14px; z-index: 999;
+      padding: 10px 22px; border-radius: 8px;
+      font-weight: 700; font-size: 14px; z-index: 999;
       transition: transform .3s ease;
       box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3);
-      pointer-events: none;
-      max-width: calc(100vw - 40px);
+      pointer-events: none; max-width: calc(100vw - 40px);
       text-align: center;
     }
     .toast.show { transform: translateX(-50%) translateY(0); }
 
-    /* Backdrop */
     .backdrop {
       position: fixed; inset: 0; background: var(--overlay);
       z-index: 350; display: none;
     }
     .backdrop.open { display: block; }
 
-    /* ============ Responsive ============ */
     @media (max-width: 900px) {
       .layout {
         grid-template-columns: 1fr;
@@ -841,8 +1135,7 @@
         transition: transform .3s ease;
         border-left: 1px solid var(--border);
         border-right: none;
-        padding: 70px 14px 30px;
-        overflow-y: auto;
+        padding: 70px 14px 30px; overflow-y: auto;
       }
       .sidebar.open {
         transform: translateX(0);
@@ -880,6 +1173,11 @@
       .prev-next a .title { font-size: 13px; }
 
       .search-overlay { padding: 20px 14px; }
+
+      .verse-box { padding: 22px 20px 20px; }
+      .verse-text { padding: 0 8px; }
+
+      .halal-haram-grid { grid-template-columns: 1fr; gap: 12px; }
     }
 
     @media (max-width: 600px) {
@@ -898,6 +1196,27 @@
       .contact-icon { font-size: 1.5rem; }
       .contact-text strong { font-size: 14px; }
       .contact-text small { font-size: 11.5px; }
+
+      .declaration-box { padding: 24px 18px 22px; }
+      .declaration-title { font-size: 1.2rem; }
+      .declaration-text { font-size: 13.5px; line-height: 1.9; }
+
+      .verse-box { padding: 20px 14px 18px; }
+      .verse-note { font-size: 12.5px; padding-top: 12px; margin-top: 14px; }
+
+      .join-condition-box { padding: 18px 16px; }
+      .freedom-box, .no-retreat-box, .grace-period-box, .temporary-mixed-box { padding: 20px 18px 18px; }
+      .hh-card { padding: 16px 18px; }
+      .grace-step { padding: 10px 12px; gap: 10px; }
+      .grace-step-num { width: 30px; height: 30px; font-size: 13px; }
+
+      .strategic-vision-box { padding: 28px 18px 20px; }
+      .strategic-vision-box > h3 { font-size: 1.2rem; }
+      .phase-card { padding: 14px 14px; gap: 12px; }
+      .phase-num { width: 38px; height: 38px; font-size: 14px; }
+      .phase-title { font-size: 14px; }
+      .phase-desc { font-size: 12.5px; }
+      .phase-desc li { font-size: 12px; }
     }
 
     @media (max-width: 500px) {
@@ -920,10 +1239,13 @@
       .top-bar, .sidebar, .to-top, .skip-link, .search-overlay,
       .breadcrumb-actions, .prev-next, footer .footer-links,
       .progress-bar, .backdrop, .toast, .sidebar-toggle,
-      .hero-jp, .hero-divider { display: none !important; }
+      .hero-jp, .hero-divider, .declaration-jp { display: none !important; }
       body { background: #fff !important; color: #000 !important; font-size: 12pt; }
       .layout { display: block; padding: 0; max-width: none; }
-      .section-content, .section-header, .home-hero {
+      .section-content, .section-header, .home-hero, .declaration-box,
+      .verse-box, .join-condition-box, .hh-card, .freedom-box,
+      .no-retreat-box, .grace-period-box, .ease-box,
+      .temporary-mixed-box, .strategic-vision-box, .phase-card {
         border: 1px solid #bbb !important;
         box-shadow: none !important;
         background: #fff !important;
@@ -934,11 +1256,13 @@
         -webkit-text-fill-color: #000 !important;
         color: #000 !important;
       }
+      .declaration-title, .verse-text { color: #000 !important; }
       a { color: #000 !important; text-decoration: none !important; }
       th { background: #eee !important; color: #000 !important; }
       .breadcrumb { display: flex !important; }
       .section-header { break-inside: avoid; }
       .contact-link { border: 1px solid #bbb !important; background: #fafafa !important; }
+      .hh-card.halal, .hh-card.haram { border: 1px solid #bbb !important; background: #fafafa !important; }
     }
   </style>
 </head>
@@ -947,7 +1271,6 @@
   <a href="#main" class="skip-link">تخطي إلى المحتوى</a>
   <div class="progress-bar" id="progressBar"></div>
 
-  <!-- ============ Top Bar ============ -->
   <header class="top-bar">
     <div class="container">
       <a href="#home" class="brand" data-nav="home">
@@ -967,7 +1290,6 @@
     </div>
   </header>
 
-  <!-- ============ Search Overlay ============ -->
   <div class="search-overlay" id="searchOverlay" role="dialog" aria-label="بحث في القوانين">
     <div class="search-box">
       <div class="search-input-wrap">
@@ -988,7 +1310,6 @@
 
   <div class="backdrop" id="backdrop"></div>
 
-  <!-- ============ Layout ============ -->
   <div class="layout">
     <aside class="sidebar" id="sidebar" aria-label="قائمة الأقسام">
       <button class="sidebar-close" id="sidebarClose" aria-label="إغلاق القائمة" type="button">✕</button>
@@ -1026,11 +1347,11 @@
     </main>
   </div>
 
-  <!-- ============ Footer ============ -->
   <footer>
     <div class="footer-links">
       <a href="#home" data-nav="home">الرئيسية</a>
-      <a href="#principles" data-nav="principles">المبادئ</a>
+      <a href="#principles" data-nav="principles">البراءة</a>
+      <a href="#extra" data-nav="extra">النقابات</a>
       <a href="#penalties" data-nav="penalties">العقوبات</a>
       <a href="#appeals" data-nav="appeals">الاستئناف</a>
       <a href="#contact" data-nav="contact">تواصل</a>
@@ -1042,19 +1363,49 @@
   <button class="to-top" id="toTop" aria-label="العودة للأعلى" type="button">↑</button>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <!-- ============================================= -->
-  <!-- ============ TEMPLATES ====================== -->
-  <!-- ============================================= -->
-
   <template id="tpl-principles">
+    <div class="declaration-box">
+      <div class="declaration-jp">王国シロ · 宣言</div>
+      <h3 class="declaration-title">إعلان البراءة</h3>
+      <p class="declaration-text">
+        تُعلن مملكة شيرو — ومؤسّسوها — بلسانٍ صريحٍ لا يعرف المداهنة،
+        براءتها التامة من كل فعلٍ يصدر عن أي عضوٍ بصفته الشخصية،
+        في أي مساحةٍ ليست تحت إشرافها المباشر.
+      </p>
+      <div class="declaration-divider"><span>◆</span></div>
+      <p class="declaration-text">
+        براءةً لا رجعة فيها، لا نقبل فيها شفاعةً ولا تبرئة.
+        ومن لصق بنا ذنباً لم نقترفه، أو نسب إلينا فعلاً لم نأمر به —
+        فذلك المفترى، ونحن منه براء. <strong>نحن منكم براء، مما تفعلون</strong>،
+        في المساحات التي لم نبنِها ولم نُشرف عليها.
+      </p>
+    </div>
+
+    <div class="verse-box">
+      <div class="verse-text">
+        ﴿ كَمَثَلِ الشَّيْطَانِ إِذْ قَالَ لِلْإِنسَانِ اكْفُرْ فَلَمَّا كَفَرَ قَالَ إِنِّي بَرِيءٌ مِّنكَ إِنِّي أَخَافُ اللَّهَ رَبَّ الْعَالَمِينَ ﴾
+      </div>
+      <div class="verse-ref">سورة الحشر — الآية ١٦</div>
+      <div class="verse-note">
+        في هذه الآية الكريمة أصلٌ في <strong>مشروعية إعلان البراءة من فعل الغير</strong>.
+        فالشيطان — وهو أشدّ الأعداء — أعلن براءته ممن أطاعه، فقال: <strong>﴿إِنِّي بَرِيءٌ مِّنكَ﴾</strong>.
+        وإذا كان الشيطان يعلن براءته، فكيف بنا ونحن نبرأ إلى الله من كل منكرٍ يُنسب إلينا زوراً،
+        أو يرتكبه أحدٌ بصفته الشخصية في مساحةٍ لا نُشرف عليها؟
+        <br><br>
+        <strong>نحن منكم براء، مما تفعلون</strong> — في النقابات التي لم نؤسّسها،
+        وفي المساحات المختلطة التي لم نبنِها، وفي الأغاني والكلمات التي لم نأمر بها ولم نُقرّها.
+      </div>
+    </div>
+
     <ol>
       <li>كل عضو مسؤول عن حسابه ورسائله وتصرفاته. وجود العضو في المجموعة لا يعني أن الإدارة تقرّ أو تتبنّى مخالفاته الشخصية.</li>
       <li>تُطبّق القواعد على الجميع دون تمييز. يُحدَّد الإجراء بحسب نوع المخالفة وضررها وتكرارها.</li>
       <li>تُفسّر الإدارة هذه القواعد بما يحقق غرضها، مع توضيح سبب الإجراء للعضو متى أمكن، وحفظ خصوصية الأطراف.</li>
       <li>لا تمنع هذه اللائحة أي شخص من طلب المساعدة أو الإبلاغ عن خطر أو مخالفة عبر القنوات المناسبة.</li>
     </ol>
+
     <div class="note">
-      <strong>تنويه هام:</strong> الإدارة بريئة من أي ذنب أو مخالفة يرتكبها أي عضو بصفة شخصية. المسؤولية فردية، والنتيجة تتبع الفعل.
+      <strong>تنويه هام:</strong> مملكة شيرو ومؤسّسوها بريئون من أي ذنب أو مخالفة يرتكبها أي عضو بصفته الشخصية. المسؤولية فردية، والنتيجة تتبع الفعل.
     </div>
   </template>
 
@@ -1074,25 +1425,332 @@
   </template>
 
   <template id="tpl-extra">
-    <p>هذه القواعد تُضاف إلى القواعد الأساسية ولا تستبدلها.</p>
-    <h3>مجموعة الشباب</h3>
+    <div class="declaration-box gold">
+      <div class="declaration-jp">王国シロ · 誓い</div>
+      <h3 class="declaration-title">قسم النقابات الصافية</h3>
+      <p class="declaration-text">
+        نُشهد الله، ونُشهد من يقرأ: كل نقابةٍ رفعنا لها راية،
+        وكل مجلسٍ أسّسناه في مملكة شيرو — إنما هو مجلسٌ واحدُ الطيف،
+        لا يخالطه غيره. إمّا للشباب خاصةً، أو للبنات خاصةً.
+      </p>
+      <div class="declaration-divider"><span>◆</span></div>
+      <p class="declaration-text">
+        لم نبنِ مختلطاً قط، ولا رضينا به، ولا أذنّا فيه.
+        ومن ادّعى وجود نقابةٍ مختلطةٍ أسّستها المملكة بيدها — فقد افترى، ونحن منه براء.
+      </p>
+    </div>
+
+    <h3>النقابات الرسمية للمملكة</h3>
     <ul>
-      <li>تبقى المزاحمة والمنافسة ضمن حدود الاحترام؛ لا يُقبل استخدام «المزاح» لتبرير الإهانة أو التنمر.</li>
-      <li>يمنع تحويل النقاشات إلى تحديات أو استفزازات متكررة تستهدف عضوًا بعينه.</li>
-      <li>تُرفع الخلافات الشخصية إلى الإدارة بدل تعبئة الأعضاء ضد طرف آخر.</li>
+      <li><strong>نقابات الشباب:</strong> مساحات مخصّصة للشباب وحدهم، لا تُخالطها عضوة، ولا يُسمح فيها بما لا يليق من قولٍ أو فعل.</li>
+      <li><strong>نقابات البنات:</strong> مساحات مخصّصة للبنات وحدهنّ، محفوظة الحدود، مصونة الخصوصية، لا يدخلها عضو.</li>
     </ul>
-    <h3>مجموعة البنات</h3>
+
+    <h3>ما ليس من المملكة</h3>
     <ul>
-      <li>تُحترم الحدود الشخصية، ويُمنع الضغط على أي عضوة لمشاركة صور أو معلومات أو تفاصيل خاصة.</li>
-      <li>يمنع تداول الأسرار أو الصور أو المحادثات الخاصة، حتى على سبيل المزاح أو الفضول.</li>
-      <li>لا تُستخدم المجموعة للتحريض الجماعي أو نشر الشائعات أو إحراج عضوة أمام الأخريات.</li>
+      <li><strong>المساحات المختلطة — أصلُ الذنب:</strong> مملكة شيرو <strong>لا تُقرّ الاختلاط</strong> في أي مساحةٍ أسّستها بيدها، ولا تُشرف عليه، ولا تتحمّل تبعة ما يجري فيه. والاختلاط بين الجنسين في مساحةٍ واحدة — وإن كان الحديث فيها "عاديًا" — <strong>ذنبٌ في أصله</strong> قبل أن نتحدّث عن الأغاني أو الكلمات.</li>
+      <li><strong>النقابات غير التابعة:</strong> أي نقابةٍ خارج مملكة شيرو — لم يؤسّسها مؤسّسو المملكة، ولم تُعتمد رسمياً — فإن المملكة <strong>بريئة تماماً</strong> من كل ما يجري فيها: من اختلاطٍ، أو أغانٍ، أو كلمات، أو سلوكيات، أو مخالفات.</li>
+      <li><strong>الذنوب المتراكمة في المختلط:</strong> المساحة المختلطة تجمع <strong>ذنبين على الأقل</strong>: ذنب الاختلاط نفسه، وذنب ما يُنشر فيها من محرّم.</li>
+      <li><strong>المسؤولية الفردية:</strong> من نشر أو تكلّم أو خالف، فإنما يفعل بصفته الشخصية وحدها. الذنب يتبع فاعله، واليد التي ترتكب هي التي تُسأل. <strong>ولا تُسأل المملكة عن ذنبٍ لم تأمر به ولم تُقرّه</strong>.</li>
     </ul>
-    <h3>المجموعة المختلطة</h3>
-    <ul>
-      <li>يُمنع التحرش أو التعليق الجنسي غير المرغوب فيه أو الإلحاح في الرسائل الخاصة.</li>
-      <li>لا يُفترض الترحيب بالتواصل الخاص أو مشاركة الصور والمعلومات؛ يجب احترام الموافقة الصريحة وحدود كل عضو.</li>
-      <li>يمنع استخدام المجموعة للضغط العاطفي أو طلب الصور أو البيانات الشخصية.</li>
-    </ul>
+
+    <h3>الموسيقى والإنشاد: حدود الحلال والحرام</h3>
+    <p>
+      المملكة لا تُحرّم الصوت الطيب، ولا الكلمة الجميلة، ولا تمنع ما أباحه الشرع.
+      إنما تمنع ما جاءت النصوص بالنهي عنه. وهذا التفصيل:
+    </p>
+
+    <div class="halal-haram-grid">
+      <div class="hh-card halal">
+        <h4><span>✅</span> مباح</h4>
+        <ul>
+          <li><strong>الشعر</strong> — بنثرٍ أو نظمٍ، إنشاداً كان أو كتابةً، ما دام لا فحش فيه.</li>
+          <li><strong>الإنشاد</strong> — القصائد والأناشيد الإسلامية، والمدح النبوي، والأشعار الهادفة.</li>
+          <li><strong>الدف</strong> — الآلة الوحيدة التي جاءت السنة بجوازها في الأعراس والأعياد للنساء.</li>
+          <li><strong>الصوت البشري</strong> — الغناء بالكلمات الطيبة بلا معازف، في حدود ما أباحه أهل العلم.</li>
+          <li><strong>الأذان والتلاوة والابتهالات</strong> — كل ما يُقرّب من الله.</li>
+        </ul>
+      </div>
+      <div class="hh-card haram">
+        <h4><span>⛔</span> محرّم</h4>
+        <ul>
+          <li><strong>المعازف</strong> — كالعود، والقانون، والكمان، والطبول (غير الدف)، وآلات الموسيقى المعروفة عند أهل العلم بالتحريم.</li>
+          <li><strong>الكلمات الفاحشة</strong> — الغزل الصريح، والكلام الجنسي، وكل ما يُشيع الفحشاء.</li>
+          <li><strong>الأغاني المصحوبة بمعازف</strong> — ولو كانت كلماتها بريئة، فالمعازف نفسها حرام.</li>
+          <li><strong>الموسيقى الصاخبة</strong> — ما يُذهب الحياء ويُقيم الفحش.</li>
+          <li><strong>الأغاني التي تُشيع المنكر</strong> — أو تُهوّن من الفواحش أو تدعو إليها.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="note">
+      <strong>القاعدة الذهبية:</strong> ما أجازه الشرع — فمسموح، ولا يضرّه إلا الفحش. وما منعه الشرع — فممنوع، ولا يُبيحه تسميته "فنًا" أو "تراثًا" أو "عادة". الشعر والدف والإنشاد: مباح. المعازف والكلمات الفاحشة: محرّمة.
+    </div>
+
+    <h3>ميثاق الانضمام — حرية الاختيار، وعهدٌ لا رجعة فيه</h3>
+
+    <div class="freedom-box">
+      <h4><span>🕊️</span> الباب مفتوح — والاختيار حرّ</h4>
+      <p>
+        مملكة شيرو <strong>لا تُجبر أحداً</strong> على الانضمام، ولا تُطارد من اختار البقاء خارجاً.
+        الباب مفتوح لمن أراد، والاختيار حرٌّ تماماً. من أراد أن ينضمّ فمرحباً به،
+        ومن أراد أن يبقى في مساحته الخاصة فلا لوم عليه، ولا مطاردة.
+      </p>
+      <span class="verse-inline">﴿ لَا إِكْرَاهَ فِي الدِّينِ ۖ قَد تَبَيَّنَ الرُّشْدُ مِنَ الْغَيِّ ﴾ — البقرة: ٢٥٦</span>
+      <p>
+        الانضمام <strong>عهدٌ اختياري</strong>، لا إجباراً. والنقابة تختار بحريتها الكاملة.
+        لكن — وهذا هو مفتاح الأمر — <strong>الاختيار في البداية، لا في النهاية</strong>:
+        من اختار الانضمام، اختار العهد بكامله، وأقرّ بأنه لا رجعة فيه.
+      </p>
+    </div>
+
+    <div class="join-condition-box">
+      <h4><span>📜</span> شروط الانضمام — خمسة، لا استثناء فيها</h4>
+      <p>
+        <strong>أولاً — أحادية الطيف:</strong> النقابة غير مختلطة، إما للشباب خاصةً أو للبنات خاصةً.
+        <strong>الاختلاط شرط رفض قاطع، لا تفاوض عليه</strong>.
+      </p>
+      <p>
+        <strong>ثانياً — نبذ المحرّم:</strong> التعهّد الصريح بعدم نشر <strong>معازف</strong>،
+        أو <strong>أغانٍ محرّمة</strong>، أو <strong>كلمات فاحشة</strong>، أو محتوى يُخالف الشرع.
+      </p>
+      <p>
+        <strong>ثالثاً — إقرار المباح:</strong> الالتزام بعدم تحريم ما أباحه الشرع،
+        من <strong>شعرٍ ودفٍ وإنشادٍ وكلماتٍ طيبة</strong> — فلا تُضيَّق على الأعضاء بحجّة "التحفّظ".
+      </p>
+      <p>
+        <strong>رابعاً — قبول المراجعة:</strong> قبول المملكة حق المراجعة والتنبيه عند ورود شكوى موثّقة،
+        دون أن يكون للمملكة حق التدخّل في تفاصيل النقابة الداخلية أو قراراتها الخاصة.
+      </p>
+      <p>
+        <strong>خامساً — جزاء الإخلال:</strong> من خالف هذه الشروط، عُدّت نقابته <strong>خارج المملكة</strong>،
+        وسقط عنها اسم المملكة وحمايتها.
+      </p>
+    </div>
+
+    <div class="no-retreat-box">
+      <h4><span>⛔</span> العهد لا رجعة فيه — كلمة الشرف</h4>
+      <p>
+        من أعلن انضمامه إلى مملكة شيرو، وقَبِل الميثاق بكامل شروطه،
+        <strong>فقد أقرّ عهداً لا رجعة فيه</strong>. لا يحق له بعد ذلك التراجع،
+        ولا نقض العهد، ولا العودة إلى ما كان عليه قبل الانضمام.
+      </p>
+      <p>
+        <strong>من رجع عن عهده</strong> — بأن أعاد الأغاني المحرّمة، أو ألغى منع الاختلاط،
+        أو نقض أي شرط من شروط الميثاق — <strong>عُدّت نقابته خارج المملكة فوراً</strong>،
+        وسقط عنها اسم المملكة وحمايتها، <strong>ولا يُقبل رجوعه للانضمام مرة أخرى</strong>.
+      </p>
+      <p>
+        <strong>لماذا لا رجعة؟</strong> لأن العهد ليس لعبة، والكلمة ليست مجاملة.
+        من أعطى عهداً ثم نقضه، فقد خان الأمانة، والخائن لا يُؤتمن على مساحةٍ تحمل اسم المملكة.
+      </p>
+      <span class="verse-inline">﴿ وَأَوْفُوا بِالْعَهْدِ ۖ إِنَّ الْعَهْدَ كَانَ مَسْئُولًا ﴾ — الإسراء: ٣٤</span>
+    </div>
+
+    <div class="grace-period-box">
+      <h4><span>⏳</span> أسبوع التهيئة — رحمةً لا تشديداً</h4>
+      <p class="grace-intro">
+        <strong>الدين يسر، لا عسر.</strong> ولأن المملكة تُدرك أن الانتقال من نظامٍ إلى آخر
+        يحتاج وقتاً، فإنها تُمنح النقابة المنضمّة <strong>أسبوعاً كاملاً (سبعة أيام)</strong>
+        للتهيئة الكاملة، قبل تطبيق النظام بحذافيره.
+      </p>
+
+      <div class="grace-timeline">
+        <div class="grace-step">
+          <div class="grace-step-num">١</div>
+          <div class="grace-step-content">
+            <strong>اليوم الأول — قبول العهد</strong>
+            <span>تُعلن النقابة انضمامها، وتُوقّع الميثاق، وتبدأ فترة التهيئة رسمياً. يُسجَّل تاريخ البدء.</span>
+          </div>
+        </div>
+        <div class="grace-step">
+          <div class="grace-step-num">٢</div>
+          <div class="grace-step-content">
+            <strong>الأيام ٢-٦ — التهيئة الكاملة</strong>
+            <span>تُزيل النقابة المحتوى المخالف، وتُعلن القواعد للأعضاء، وتُهيّئ المساحة. <strong>لا عقوبة خلال هذه الفترة</strong> — فقط تنبيه وتوجيه.</span>
+          </div>
+        </div>
+        <div class="grace-step">
+          <div class="grace-step-num">٣</div>
+          <div class="grace-step-content">
+            <strong>اليوم السابع — إغلاق التهيئة</strong>
+            <span>ينتهي الأسبوع، ويبدأ التطبيق الكامل للنظام. من احتاج تمديداً، <strong>يطلب قبل انتهاء اليوم السابع</strong>، ويُمنح تمديداً استثنائياً إن كان له عذر مشروع.</span>
+          </div>
+        </div>
+        <div class="grace-step">
+          <div class="grace-step-num">٤</div>
+          <div class="grace-step-content">
+            <strong>اليوم الثامن وما بعده — التطبيق الكامل</strong>
+            <span>تُطبَّق إجراءات المخالفة بصورة تصاعدية، بحسب الجدول المعتمد. تنتهي فترة الرحمة، ويبدأ الحساب.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ease-box">
+      <p>
+        <strong>قاعدة اليسر:</strong> الدين يسر، لا عسر.
+        <strong>﴿ يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ وَلَا يُرِيدُ بِكُمُ الْعُسْرَ ﴾</strong> — البقرة: ١٨٥.
+        كل ما في هذا الميثاق من تشديد، فإنما هو على المحرّم فقط —
+        لا على المباح، ولا على العادات الطيبة، ولا على ما لم يأتِ الشرع بمنعه.
+        الرحمة قبل العقوبة، والتوجيه قبل الإنذار، والستر قبل الفضيحة،
+        وأسبوع التهيئة قبل التطبيق — كل ذلك من اليسر الذي جاء به الشرع.
+      </p>
+    </div>
+
+    <h3>بندٌ استثنائي — النقابات المختلطة المنضمّة مؤقتاً</h3>
+
+    <div class="temporary-mixed-box">
+      <h4><span>⚠️</span> واقعٌ نُقرّه بصدق، وبراءةٌ نُعلنها بوضوح</h4>
+      <p>
+        مملكة شيرو تنظر إلى الواقع بعينٍ مفتوحة، لا تُداريه ولا تُخفيه.
+        <strong>قد تنضمّ إلى المملكة — في مرحلةٍ من مراحلها — نقابات مختلطة</strong>،
+        لأسبابٍ توسّعية أو تنظيمية. المملكة لا تُنكر هذا الاحتمال. لكنها تُعلن معه — بوضوحٍ تام — ما يلي:
+      </p>
+      <ul>
+        <li>
+          <strong>ما أسّسته المملكة بيدها هو غير مختلط حصراً.</strong>
+          نقابات الشباب ونقابات البنات — هذا أصلنا، وهذا ما نفتخر به، وهذا ما لن نتخلّى عنه.
+        </li>
+        <li>
+          <strong>إذا وُجدت نقابة مختلطة تحمل اسم المملكة، فهي التي طلبت الانضمام إلينا.</strong>
+          نحن لم نؤسّسها، ولم نأمر بها، ولم نُشرف على إنشائها. هي جاءتنا، لا نحن جئناها.
+        </li>
+        <li>
+          <strong>المملكة بريئة تماماً من ذنوب النقابات المختلطة:</strong>
+          من ذنب الاختلاط نفسه، ومن كل ما يجري فيها من أغانٍ محرّمة أو سلوكيات أو كلمات.
+          <strong>نحن منكم براء، مما تفعلون</strong> — كما قال سبحانه.
+        </li>
+        <li>
+          <strong>قبولنا لها مؤقت، وضرورة مرحلية، وليس إقراراً بالاختلاط.</strong>
+          الهدف واحد: أن تنمو المملكة، وتكبر، وتصل إلى ما تطمح إليه.
+          <strong>دخلناها لنزدهر فقط، لا لنُقرّها.</strong>
+        </li>
+        <li>
+          <strong>هذا ليس رضا بالاختلاط، ولا تبنّياً له، ولا تشجيعاً عليه.</strong>
+          إنما هو صبرٌ على الطريق، ومرحلةٌ في رحلة، وسياسةُ واقعٍ لا سياسةُ مبدأ.
+        </li>
+      </ul>
+      <div class="warning-note">
+        <strong>تنبيه:</strong> وجود نقابة مختلطة منضمّة لا يُغيّر من حقيقة أن المملكة بريئة من ذنبها.
+        ومن حاول أن يلصق بالمملكة ذنباً يجري في نقابةٍ مختلطةٍ انضمّت — فقد افترى،
+        والمملكة منه براء. <strong>نحن لم نؤسّسها، ولم نُقرّها، ولم نأمر بها.</strong>
+      </div>
+    </div>
+
+    <h3>الرؤية المستقبلية — الطريق إلى المملكة النقية</h3>
+
+    <div class="strategic-vision-box">
+      <h3>خطة التطهير والتحوّل</h3>
+      <div class="vision-subtitle">王国シロ · 未来計画 — أربع مراحل حتى النقاء الكامل</div>
+
+      <div class="phase-timeline">
+        <div class="phase-card">
+          <div class="phase-num">١</div>
+          <div class="phase-content">
+            <div class="phase-title">
+              المرحلة الأولى — النموّ
+              <span class="phase-badge current">الآن</span>
+            </div>
+            <div class="phase-desc">
+              <strong>الهدف:</strong> توسيع قاعدة المملكة، وزيادة عدد النقابات والأعضاء.
+              <ul>
+                <li>قبول النقابات المختلطة <strong>مؤقتاً</strong> كضرورة مرحلية.</li>
+                <li>إعلان البراءة الكاملة من ذنوبها في كل بيان.</li>
+                <li>البناء على الأعداد، والاستفادة من الزخم لترسيخ اسم المملكة.</li>
+                <li>لا إقرار بالاختلاط، ولا تبنٍّ له — فقط صبرٌ على الطريق.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="phase-arrow">↓</div>
+
+        <div class="phase-card">
+          <div class="phase-num">٢</div>
+          <div class="phase-content">
+            <div class="phase-title">
+              المرحلة الثانية — التطهير
+              <span class="phase-badge next">قادم</span>
+            </div>
+            <div class="phase-desc">
+              <strong>الهدف:</strong> التخلص التدريجي من النقابات المختلطة، مع تقدم المملكة وقوّتها.
+              <ul>
+                <li>خطة زمنية واضحة لإلغاء النقابات المختلطة <strong>نهائياً</strong>.</li>
+                <li>تحويل أعضاء النقابات المختلطة إلى النقابات الصافية (شباب أو بنات).</li>
+                <li>إغلاق باب الانضمام لأي نقابة مختلطة جديدة.</li>
+                <li>الإعلان الرسمي عن نهاية المرحلة الانتقالية.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="phase-arrow">↓</div>
+
+        <div class="phase-card">
+          <div class="phase-num">٣</div>
+          <div class="phase-content">
+            <div class="phase-title">
+              المرحلة الثالثة — التحوّل
+              <span class="phase-badge next">قادم</span>
+            </div>
+            <div class="phase-desc">
+              <strong>الهدف:</strong> تحويل النقابات من مجرد "جروبات دردشة" إلى <strong>مساحات قِيمة</strong>.
+              <ul>
+                <li><strong>مساحات تعليمية:</strong> دورات، دروس، ورش عمل، محتوى نافع.</li>
+                <li><strong>مساحات تطويرية:</strong> تعلّم مهارات، بناء مشاريع، تطوير الذات.</li>
+                <li><strong>مساحات تحفيزية:</strong> تحديات، أهداف، إنجازات، دعم متبادل.</li>
+                <li><strong>بناء العضو نفسه:</strong> كل عضو يخرج من النقابة وقد تعلّم شيئاً، وبنى شيئاً، وأصبح أفضل.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="phase-arrow">↓</div>
+
+        <div class="phase-card">
+          <div class="phase-num">٤</div>
+          <div class="phase-content">
+            <div class="phase-title">
+              المرحلة الرابعة — المملكة النقية
+              <span class="phase-badge final">الهدف النهائي</span>
+            </div>
+            <div class="phase-desc">
+              <strong>الرؤية الكاملة:</strong> مملكة شيرو في صورتها النهائية.
+              <ul>
+                <li><strong>لا وجود لأي نقابة مختلطة</strong> — إطلاقاً، وبدون استثناء.</li>
+                <li>كل النقابات إمّا للشباب خاصةً أو للبنات خاصةً.</li>
+                <li>كل نقابة <strong>مساحة قيمة</strong> — تعليم، تطوير، تحفيز، بناء ذات.</li>
+                <li>المملكة بيئة نظيفة، محترمة، يخرج منها العضو وقد أصبح إنساناً أفضل.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="note" style="margin-top: 24px;">
+        <strong>هذه هي الرؤية:</strong> المملكة لا تُقِرّ الاختلاط، لكنها تصبر عليه مرحلةً،
+        ثم تُلغيه نهائياً، ثم تُحوّل النقابات إلى ما تستحق أن تكون عليه:
+        <strong>مساحات تبني الإنسان، لا تُضيّع وقته</strong>.
+        ومن أراد أن يكون جزءاً من هذه الرحلة، فمرحباً به. ومن أراد أن يقف خارجاً، فحريته محفوظة.
+      </div>
+    </div>
+
+    <h3>إجراءات المخالفة (على النقابات المنضمّة)</h3>
+    <ol>
+      <li><strong>خلال أسبوع التهيئة:</strong> تنبيه وتوجيه فقط، بلا عقوبة.</li>
+      <li><strong>بعد التهيئة — تنبيه:</strong> لأول مخالفة غير مقصودة أو بسيطة.</li>
+      <li><strong>إنذار أول:</strong> عند تكرار نشر المحرّم أو التساهل معه.</li>
+      <li><strong>إنذار أخير:</strong> عند تكرار المخالفة خلال مدة سريان الإنذار.</li>
+      <li><strong>تعليق العضوية:</strong> من 7 إلى 30 يوماً، بحسب حجم الضرر.</li>
+      <li><strong>إزالة نهائية من المملكة:</strong> عند المخالفة الجسيمة، أو التكرار بعد التعليق، أو <strong>عند نقض العهد</strong>، أو اكتشاف اختلاطٍ في نقابةٍ ادّعت أنها أحادية.</li>
+    </ol>
+
+    <div class="note">
+      <strong>بيان ختامي:</strong> مملكة شيرو ومؤسّسوها براء من كل ما يُنسب إليهم زوراً،
+      ومن كل ما يرتكبه الأعضاء خارج مساحاتنا الرسمية، ومن كل ذنبٍ يجري في المساحات المختلطة —
+      سواء كانت غير منضمّة، أو منضمّة مؤقتاً. <strong>نحن منكم براء، مما تفعلون</strong> — براءةً لا رجعة فيها.
+    </div>
   </template>
 
   <template id="tpl-actions">
@@ -1125,6 +1783,10 @@
           <tr><td>سبام أو إعلان غير مصرّح به</td><td>تنبيه، ثم إنذار عند التكرار</td></tr>
           <tr><td>انتحال هوية أو تضليل متعمد</td><td>إنذار أخير، وقد يصل إلى إيقاف مؤقت</td></tr>
           <tr><td>نشر محادثة أو صورة أو بيانات خاصة دون إذن</td><td>إيقاف مؤقت + إزالة المحتوى (وقد تصل للإزالة النهائية)</td></tr>
+          <tr><td>نشر معازف أو أغانٍ محرّمة أو كلمات فاحشة في النقابات الرسمية</td><td>إنذار أول أو إنذار أخير + إزالة المحتوى</td></tr>
+          <tr><td>تحريم ما أباحه الشرع (شعر / دف / إنشاد) على الأعضاء</td><td>تنبيه ثم إنذار عند التكرار — لا يُقبل التشديد بلا دليل</td></tr>
+          <tr><td>اكتشاف اختلاطٍ في نقابةٍ ادّعت أنها أحادية</td><td>إزالة فورية من المملكة بعد تحقّق موثّق</td></tr>
+          <tr><td><strong>نقض العهد</strong> — الرجوع عن شروط الميثاق بعد قبولها</td><td><strong>إزالة نهائية فورية</strong>، ولا يُقبل الرجوع للانضمام</td></tr>
           <tr><td>تخريب المجموعة أو بلاغ كاذب متعمد</td><td>إيقاف مؤقت (وقد تصل للإزالة النهائية)</td></tr>
           <tr><td>تهديد موثوق أو ابتزاز أو تحرش جسيم أو تشهير متعمد</td><td>تقييد فوري ثم مراجعة، وقد تصل للإزالة النهائية</td></tr>
           <tr><td>تكرار المخالفة بعد إنذار أخير</td><td>إيقاف مؤقت</td></tr>
@@ -1144,6 +1806,12 @@
       <li><strong>عدم ازدواج العقوبة:</strong> لا تُفرض عقوبتان على السلوك نفسه.</li>
       <li><strong>صلاحيات المشرف:</strong> يجوز له إزالة محتوى مخالف وإصدار تنبيه أو إنذار ورفع تقرير. لا يقرر المشرف منفردًا الإزالة النهائية.</li>
       <li><strong>الخصوصية:</strong> يُنظر في طلب حذف بيانات العضو خلال 72 ساعة، ما لم يكن الاحتفاظ بها لازمًا لمراجعة بلاغ موثّق.</li>
+      <li><strong>الاختلاط:</strong> وجود الجنسين في مساحةٍ واحدةٍ على نحوٍ يفتح باب الفتنة. وهو ذنبٌ في أصله، مستقلٌّ عن أي محرّمٍ آخر قد يجري في تلك المساحة.</li>
+      <li><strong>المعازف:</strong> الآلات الموسيقية المعروفة عند أهل العلم بالتحريم، كالعود والقانون والكمان والطبول (غير الدف).</li>
+      <li><strong>نقض العهد:</strong> تراجع النقابة عن أي شرطٍ من شروط ميثاق الانضمام بعد قبوله رسمياً — سواء بإعادة الأغاني المحرّمة، أو إلغاء منع الاختلاط، أو نقض أي بندٍ آخر. جزاؤه: الإزالة النهائية من المملكة، وعدم قبول رجوعها.</li>
+      <li><strong>أسبوع التهيئة:</strong> سبعة أيامٍ تُمنح للنقابة المنضمّة حديثاً لتهيئة مساحتها، لا تُفرض فيها عقوبة، فقط تنبيه وتوجيه.</li>
+      <li><strong>النقابة المختلطة المنضمّة مؤقتاً:</strong> نقابة مختلطة طلبت الانضمام إلى المملكة في مرحلة النمو. المملكة تقبلها مؤقتاً لأغراض توسّعية، وتُعلن براءتها الكاملة من ذنوبها (الاختلاط نفسه، الأغاني، السلوكيات). تُلغى نهائياً في مرحلة التطهير، ولا تُعتبر أبداً من تأسيس المملكة.</li>
+      <li><strong>خطة التطهير:</strong> الخطة الزمنية الرباعية التي تنتهي بإلغاء كل النقابات المختلطة نهائياً، وتحويل النقابات إلى مساحات تعليمية وتطويرية وتحفيزية.</li>
     </ul>
   </template>
 
@@ -1154,6 +1822,7 @@
       <li>يراجع الاعتراض مسؤول إداري لم يتخذ القرار الأصلي متى أمكن، ويصدر الرد خلال مدة معقولة.</li>
       <li>لا يوقف الاعتراض إجراءً مؤقتًا لازمًا لحماية الأعضاء.</li>
       <li>يُمنع الانتقام من مقدّم البلاغ أو الشهود أو من يطلب مراجعة القرار بحسن نية.</li>
+      <li>في حالة نقض العهد: لا يُقبل الاستئناف على قرار الإزالة، لأن النقض ذنبٌ لا يُبرَّر، والعهد لا يُنقض.</li>
     </ol>
   </template>
 
@@ -1163,6 +1832,16 @@
       أي تعديل جوهري عليها يُعلن بوضوح مع تاريخ بدء تطبيقه.
       الغاية من القواعد حماية الأعضاء وتنظيم المساحة، لا تصعيد الخلافات أو فرض عقوبة بلا سبب موثّق.
     </p>
+    <div class="note">
+      <strong>تذكير:</strong> مملكة شيرو ومؤسّسوها براء من كل فعلٍ يصدر عن أي عضوٍ بصفته الشخصية،
+      ومن كل ما يجري في النقابات غير التابعة للمملكة، ومن كل ذنبٍ في المساحات المختلطة —
+      سواءٌ أكانت منضمّة مؤقتاً أم غير منضمّة.
+      <strong>نحن منكم براء، مما تفعلون</strong>.
+      <br><br>
+      <strong>وأخيراً:</strong> الانضمام اختيار، لكن العهد لا رجعة فيه. من اختار البقاء خارجاً فحريته محفوظة،
+      ومن اختار الانضمام فليُوفِ بعهده. <strong>﴿وَأَوْفُوا بِالْعَهْدِ﴾</strong>.
+      والمملكة تسير نحو رؤيتها النهائية: <strong>مملكة نقية، بلا مختلط، ونقابات تبني الإنسان لا تُضيِّع وقته</strong>.
+    </div>
   </template>
 
   <template id="tpl-contact">
@@ -1201,22 +1880,20 @@
   (function () {
     'use strict';
 
-    /* ========== 1) بيانات الأقسام ========== */
     var SECTIONS = [
-      { id: 'principles',  title: 'المبادئ العامة',     icon: '⚖️', desc: 'القواعد الإرشادية الأساسية التي تُبنى عليها كل القوانين' },
-      { id: 'rules',       title: 'القواعد الأساسية',    icon: '📜', desc: 'عشر قواعد تُطبّق على جميع المجموعات بلا استثناء' },
-      { id: 'extra',       title: 'قواعد إضافية',        icon: '➕', desc: 'قواعد تُضاف بحسب نوع المجموعة: شباب، بنات، مختلط' },
-      { id: 'actions',     title: 'مستويات الإجراءات',   icon: '📊', desc: 'التدرج في التعامل مع المخالفات من التنبيه إلى الإزالة' },
-      { id: 'penalties',   title: 'جدول العقوبات',       icon: '⚔️', desc: 'الإجراء المعتاد لكل نوع مخالفة في جدول موحّد' },
-      { id: 'definitions', title: 'تعاريف هامة',         icon: '📖', desc: 'مصطلحات ومفاهيم أساسية للفهم الدقيق للائحة' },
-      { id: 'appeals',     title: 'الاستئناف',           icon: '🔁', desc: 'حق العضو في الاعتراض على القرارات عبر القنوات الرسمية' },
-      { id: 'final',       title: 'قاعدة ختامية',        icon: '📌', desc: 'الأحكام العامة ونطاق سريان اللائحة' },
-      { id: 'contact',     title: 'تواصل معنا',          icon: '📞', desc: 'القنوات الرسمية للتواصل والبلاغات والاعتراضات' }
+      { id: 'principles',  title: 'المبادئ وإعلان البراءة', icon: '⚖️', desc: 'المبادئ العامة + إعلان براءة المملكة + آية سورة الحشر' },
+      { id: 'rules',       title: 'القواعد الأساسية',       icon: '📜', desc: 'عشر قواعد تُطبّق على جميع المجموعات بلا استثناء' },
+      { id: 'extra',       title: 'النقابات والرؤية',       icon: '⚜️', desc: 'حرية الاختيار + العهد + أسبوع التهيئة + المختلط المؤقت + خطة التطهير' },
+      { id: 'actions',     title: 'مستويات الإجراءات',      icon: '📊', desc: 'التدرج في التعامل مع المخالفات من التنبيه إلى الإزالة' },
+      { id: 'penalties',   title: 'جدول العقوبات',          icon: '⚔️', desc: 'الإجراء المعتاد لكل نوع مخالفة في جدول موحّد' },
+      { id: 'definitions', title: 'تعاريف هامة',            icon: '📖', desc: 'مصطلحات ومفاهيم أساسية للفهم الدقيق للائحة' },
+      { id: 'appeals',     title: 'الاستئناف',              icon: '🔁', desc: 'حق العضو في الاعتراض على القرارات عبر القنوات الرسمية' },
+      { id: 'final',       title: 'قاعدة ختامية',           icon: '📌', desc: 'الأحكام العامة ونطاق سريان اللائحة' },
+      { id: 'contact',     title: 'تواصل معنا',             icon: '📞', desc: 'القنوات الرسمية للتواصل والبلاغات والاعتراضات' }
     ];
     var SECTION_MAP = {}, SECTION_ORDER = [];
     SECTIONS.forEach(function (s) { SECTION_MAP[s.id] = s; SECTION_ORDER.push(s.id); });
 
-    /* ========== 2) المراجع ========== */
     var body = document.body;
     var viewHome = document.getElementById('viewHome');
     var viewSection = document.getElementById('viewSection');
@@ -1240,7 +1917,6 @@
     var searchResults = document.getElementById('searchResults');
     var searchBtn = document.getElementById('searchBtn');
 
-    /* ========== 3) بناء الواجهة ========== */
     function buildSidebar() {
       var html = '<li><a href="#home" data-nav="home"><span class="ico">🏠</span><span>الرئيسية</span></a></li>';
       SECTIONS.forEach(function (s) {
@@ -1261,7 +1937,6 @@
       cardsGrid.innerHTML = html;
     }
 
-    /* ========== 4) الراوتر ========== */
     function getHash() {
       var h = (location.hash || '').replace(/^#/, '');
       return h || 'home';
@@ -1279,7 +1954,6 @@
       else location.hash = hash;
     }
 
-    /* ========== 5) الرئيسية ========== */
     function showHome() {
       viewHome.classList.remove('hidden');
       viewSection.classList.add('hidden');
@@ -1291,7 +1965,6 @@
       window.scrollTo(0, 0);
     }
 
-    /* ========== 6) قسم ========== */
     function showSection(id) {
       var s = SECTION_MAP[id];
       if (!s) { showHome(); return; }
@@ -1334,7 +2007,6 @@
       window.scrollTo(0, 0);
     }
 
-    /* ========== 7) Breadcrumb ========== */
     function renderBreadcrumb(id) {
       if (!id || id === 'home') { breadcrumb.innerHTML = ''; return; }
       var s = SECTION_MAP[id];
@@ -1352,7 +2024,6 @@
         '</div>';
     }
 
-    /* ========== 8) Active Nav ========== */
     function updateActiveNav(id) {
       var links = sidebarNav.querySelectorAll('a[data-nav]');
       for (var i = 0; i < links.length; i++) {
@@ -1360,7 +2031,6 @@
       }
     }
 
-    /* ========== 9) المفضلة ========== */
     function getBookmarks() {
       try { return JSON.parse(localStorage.getItem('shiro-bookmarks') || '[]'); }
       catch (e) { return []; }
@@ -1391,7 +2061,6 @@
       }
     }
 
-    /* ========== 10) Toast ========== */
     var toastTimer;
     function showToast(msg) {
       toast.textContent = msg;
@@ -1400,7 +2069,6 @@
       toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
     }
 
-    /* ========== 11) الثيم ========== */
     function getSavedTheme() {
       try { return localStorage.getItem('shiro-theme'); } catch (e) { return null; }
     }
@@ -1419,7 +2087,6 @@
     var savedTheme = getSavedTheme();
     applyTheme(savedTheme || (mqTheme.matches ? 'light' : 'dark'));
 
-    /* ========== 12) حجم الخط ========== */
     function getSavedSize() {
       try { return localStorage.getItem('shiro-font') || 'normal'; } catch (e) { return 'normal'; }
     }
@@ -1434,7 +2101,6 @@
     }
     applyFontSize(getSavedSize());
 
-    /* ========== 13) Progress + To Top ========== */
     function updateProgress() {
       var h = document.documentElement.scrollHeight - window.innerHeight;
       var pct = h > 0 ? (window.scrollY / h) * 100 : 0;
@@ -1443,13 +2109,12 @@
       else toTop.classList.remove('show');
     }
 
-    /* ========== 14) البحث ========== */
     var searchIndex = [];
     function buildSearchIndex() {
       SECTIONS.forEach(function (s) {
         var tpl = document.getElementById('tpl-' + s.id);
         if (!tpl || !tpl.content) return;
-        var items = tpl.content.querySelectorAll('li, p, td');
+        var items = tpl.content.querySelectorAll('li, p, td, .verse-text, .verse-note, .verse-inline, .declaration-text, .join-condition-box p, .hh-card li, .freedom-box p, .no-retreat-box p, .grace-step-content, .ease-box p, .grace-intro, .temporary-mixed-box li, .temporary-mixed-box p, .warning-note, .phase-title, .phase-desc, .vision-subtitle, .strategic-vision-box .note');
         for (var i = 0; i < items.length; i++) {
           var text = items[i].textContent.replace(/\s+/g, ' ').trim();
           if (text.length < 4) continue;
@@ -1490,7 +2155,6 @@
       searchResults.innerHTML = html;
     }
 
-    /* ========== 15) Search open/close ========== */
     function openSearch() {
       searchOverlay.classList.add('open');
       if (!searchInput.value) performSearch('');
@@ -1501,7 +2165,6 @@
     }
     function closeSearch() { searchOverlay.classList.remove('open'); }
 
-    /* ========== 16) Sidebar ========== */
     function openSidebar() {
       sidebar.classList.add('open');
       backdrop.classList.add('open');
@@ -1513,7 +2176,6 @@
       sidebarToggle.setAttribute('aria-expanded', 'false');
     }
 
-    /* ========== 17) Share / Print ========== */
     function shareLink() {
       var url = location.href;
       if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -1534,7 +2196,6 @@
       document.body.removeChild(ta);
     }
 
-    /* ========== 18) الأحداث ========== */
     document.addEventListener('click', function (e) {
       var link = e.target.closest ? e.target.closest('a[href^="#"]') : null;
       if (!link) return;
@@ -1621,7 +2282,6 @@
       }
     });
 
-    /* ========== 19) تشغيل ========== */
     buildSidebar();
     buildCards();
     buildSearchIndex();
